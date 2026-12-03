@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T11:51:22.867385+00:00",
+  "updated_at": "2026-12-03T15:55:29.493434+00:00",
   "sources": [
     {
       "source": "ASGC",
       "url": "https://jobs.asgc.gg/",
-      "checked_at": "2026-12-02T11:45:35.507072+00:00",
-      "raw": 179,
+      "checked_at": "2026-12-03T15:50:17.650482+00:00",
+      "raw": 187,
       "verified": 23,
-      "errors": 64,
+      "errors": 56,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
       "details_limit": 100,
@@ -16,7 +16,7 @@
     {
       "source": "Games Jobs Index",
       "url": "https://gamesjobsindex.com/game-jobs/audio.html",
-      "checked_at": "2026-12-02T11:46:51.053803+00:00",
+      "checked_at": "2026-12-03T15:51:39.362730+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -26,7 +26,7 @@
     {
       "source": "Games Jobs Direct",
       "url": "https://www.gamesjobsdirect.com/results?k=audio",
-      "checked_at": "2026-12-02T11:46:51.053815+00:00",
+      "checked_at": "2026-12-03T15:51:39.362755+00:00",
       "raw": 3,
       "verified": 3,
       "errors": 0,
@@ -37,10 +37,10 @@
     {
       "source": "Hitmarker",
       "url": "https://hitmarker.net/jobs",
-      "checked_at": "2026-12-02T11:46:52.745804+00:00",
-      "raw": 48,
+      "checked_at": "2026-12-03T15:51:41.270810+00:00",
+      "raw": 47,
       "verified": 28,
-      "errors": 20,
+      "errors": 19,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
       "details_limit": 100,
@@ -49,7 +49,7 @@
     {
       "source": "Remote Game Jobs",
       "url": "https://remotegamejobs.com/remote-game-music-sound-design-jobs",
-      "checked_at": "2026-12-02T11:47:19.444975+00:00",
+      "checked_at": "2026-12-03T15:52:17.167668+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -60,19 +60,19 @@
     {
       "source": "GameJobs.co",
       "url": "https://gamejobs.co/search?q=audio",
-      "checked_at": "2026-12-02T11:47:20.085941+00:00",
+      "checked_at": "2026-12-03T15:52:17.948896+00:00",
       "raw": 30,
       "verified": 21,
       "errors": 9,
       "status": "partial",
-      "last_error": "Response does not contain the direct job listing",
+      "last_error": "429 Client Error: Too Many Requests for url: https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/Japan-Tokyo-Business-Tower/-Senior-Sound-Designer_R105151",
       "details_limit": 100,
       "truncated": false
     },
     {
       "source": "GameDevJobs",
       "url": "https://gamejobs.co/",
-      "checked_at": "2026-12-02T11:47:37.829450+00:00",
+      "checked_at": "2026-12-03T15:52:41.915045+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -82,7 +82,7 @@
     {
       "source": "ArtStation",
       "url": "https://www.artstation.com/jobs",
-      "checked_at": "2026-12-02T11:47:37.829469+00:00",
+      "checked_at": "2026-12-03T15:52:41.915061+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -92,19 +92,17 @@
     {
       "source": "Grackle HQ",
       "url": "https://gracklehq.com/jobs?department=Audio",
-      "checked_at": "2026-12-02T11:47:38.048357+00:00",
-      "raw": 25,
-      "verified": 7,
-      "errors": 18,
-      "status": "partial",
-      "last_error": "Response does not contain the direct job listing",
-      "details_limit": 100,
-      "truncated": false
+      "checked_at": "2026-12-03T15:52:42.114513+00:00",
+      "raw": 0,
+      "verified": 0,
+      "errors": 1,
+      "status": "error",
+      "detail": "HTTPSConnectionPool(host='gracklehq.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "source": "Skillsearch",
       "url": "https://www.skillsearch.com/search?keywords=audio",
-      "checked_at": "2026-12-02T11:48:58.813241+00:00",
+      "checked_at": "2026-12-03T15:53:07.453165+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -116,7 +114,7 @@
     {
       "source": "Work With Indies",
       "url": "https://www.workwithindies.com/categories/audio",
-      "checked_at": "2026-12-02T11:48:59.359668+00:00",
+      "checked_at": "2026-12-03T15:53:08.227396+00:00",
       "raw": 2,
       "verified": 2,
       "errors": 0,
@@ -127,7 +125,7 @@
     {
       "source": "PlayHire",
       "url": "https://playhire.io/",
-      "checked_at": "2026-12-02T11:48:59.786787+00:00",
+      "checked_at": "2026-12-03T15:53:08.725861+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -137,7 +135,7 @@
     {
       "source": "Indeed",
       "status": "candidates_found",
-      "raw": 13,
+      "raw": 14,
       "detail": "See workflow logs for query/page errors."
     },
     {
