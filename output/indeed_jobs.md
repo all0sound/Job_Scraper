@@ -1,11 +1,11 @@
 # 🟦 Indeed — Music Technology & Audio Roles
-*Last updated: 2026-12-05 03:52 UTC*
+*Last updated: 2026-12-05 21:21 UTC*
 
 **1 new role(s)** since last run · 1 total in last 24h
 
-### [Software Engineer, Audio, Level 4](https://www.indeed.com/viewjob?jk=d4d819c2814d5500) — Snap Inc.
+### [Administrative Assistant - Audio & Music Production](https://www.indeed.com/viewjob?jk=085a4568eda7b708) — The Los Angeles Film School
 - 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $133k–$235k/yr
+- 💰 **Salary:** $20/hr
 - **Work mode:** On-site
 - **Job type:** FULL TIME
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-02
