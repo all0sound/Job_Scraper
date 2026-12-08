@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06 21:19 UTC",
+  "scraped_at": "2026-12-08 03:01 UTC",
   "total": 1,
   "new_count": 0,
   "jobs": [
@@ -22,7 +22,7 @@
       "ats": "Indeed",
       "listing_verification": {
         "listing_url": "https://lafilm.exacthire.com/job/213227?source=335",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-08",
         "status": "verified",
         "posting_date_or_recency": "2026-12-02"
       },
