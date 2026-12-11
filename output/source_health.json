@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T04:10:03.206195+00:00",
+  "updated_at": "2026-12-11T06:38:29.376548+00:00",
   "sources": [
     {
       "source": "ASGC",
       "url": "https://jobs.asgc.gg/",
-      "checked_at": "2026-12-10T04:04:49.252030+00:00",
-      "raw": 150,
-      "verified": 23,
-      "errors": 67,
+      "checked_at": "2026-12-11T06:33:32.337796+00:00",
+      "raw": 152,
+      "verified": 22,
+      "errors": 69,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
       "details_limit": 100,
@@ -16,7 +16,7 @@
     {
       "source": "Games Jobs Index",
       "url": "https://gamesjobsindex.com/game-jobs/audio.html",
-      "checked_at": "2026-12-10T04:06:04.855577+00:00",
+      "checked_at": "2026-12-11T06:34:53.400923+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -26,7 +26,7 @@
     {
       "source": "Games Jobs Direct",
       "url": "https://www.gamesjobsdirect.com/results?k=audio",
-      "checked_at": "2026-12-10T04:06:04.855590+00:00",
+      "checked_at": "2026-12-11T06:34:53.400945+00:00",
       "raw": 1,
       "verified": 1,
       "errors": 0,
@@ -37,10 +37,10 @@
     {
       "source": "Hitmarker",
       "url": "https://hitmarker.net/jobs",
-      "checked_at": "2026-12-10T04:06:06.271328+00:00",
-      "raw": 47,
+      "checked_at": "2026-12-11T06:34:54.521551+00:00",
+      "raw": 44,
       "verified": 31,
-      "errors": 16,
+      "errors": 13,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
       "details_limit": 100,
@@ -49,7 +49,7 @@
     {
       "source": "Remote Game Jobs",
       "url": "https://remotegamejobs.com/remote-game-music-sound-design-jobs",
-      "checked_at": "2026-12-10T04:06:40.716720+00:00",
+      "checked_at": "2026-12-11T06:35:21.702611+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -60,10 +60,10 @@
     {
       "source": "GameJobs.co",
       "url": "https://gamejobs.co/search?q=audio",
-      "checked_at": "2026-12-10T04:06:41.518204+00:00",
-      "raw": 30,
-      "verified": 23,
-      "errors": 7,
+      "checked_at": "2026-12-11T06:35:22.405443+00:00",
+      "raw": 31,
+      "verified": 22,
+      "errors": 9,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
       "details_limit": 100,
@@ -72,7 +72,7 @@
     {
       "source": "GameDevJobs",
       "url": "https://gamejobs.co/",
-      "checked_at": "2026-12-10T04:07:05.578643+00:00",
+      "checked_at": "2026-12-11T06:35:41.732059+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -82,7 +82,7 @@
     {
       "source": "ArtStation",
       "url": "https://www.artstation.com/jobs",
-      "checked_at": "2026-12-10T04:07:05.578654+00:00",
+      "checked_at": "2026-12-11T06:35:41.732071+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -92,17 +92,19 @@
     {
       "source": "Grackle HQ",
       "url": "https://gracklehq.com/jobs?department=Audio",
-      "checked_at": "2026-12-10T04:07:05.783363+00:00",
-      "raw": 0,
-      "verified": 0,
-      "errors": 1,
-      "status": "error",
-      "detail": "HTTPSConnectionPool(host='gracklehq.com', port=443): Read timed out. (read timeout=25)"
+      "checked_at": "2026-12-11T06:35:41.915691+00:00",
+      "raw": 11,
+      "verified": 8,
+      "errors": 3,
+      "status": "partial",
+      "last_error": "Response does not contain the direct job listing",
+      "details_limit": 100,
+      "truncated": false
     },
     {
       "source": "Skillsearch",
       "url": "https://www.skillsearch.com/search?keywords=audio",
-      "checked_at": "2026-12-10T04:07:31.112042+00:00",
+      "checked_at": "2026-12-11T06:35:55.600517+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -114,7 +116,7 @@
     {
       "source": "Work With Indies",
       "url": "https://www.workwithindies.com/categories/audio",
-      "checked_at": "2026-12-10T04:07:31.887945+00:00",
+      "checked_at": "2026-12-11T06:35:56.253925+00:00",
       "raw": 2,
       "verified": 2,
       "errors": 0,
@@ -125,7 +127,7 @@
     {
       "source": "PlayHire",
       "url": "https://playhire.io/",
-      "checked_at": "2026-12-10T04:07:32.605082+00:00",
+      "checked_at": "2026-12-11T06:35:56.930151+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,

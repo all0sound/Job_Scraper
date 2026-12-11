@@ -1,8 +1,121 @@
 {
-  "scraped_at": "2026-12-10 04:07 UTC",
-  "total": 7,
-  "new_count": 3,
+  "scraped_at": "2026-12-11 06:35 UTC",
+  "total": 8,
+  "new_count": 5,
   "jobs": [
+    {
+      "title": "Technical Audio Artist - UFC",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
+      "ats": "ASGC",
+      "job_type": "Full-Time",
+      "location": "Vancouver, British Columbia, Canada",
+      "board_activated_on": "2026-12-10",
+      "date_posted": "2026-12-09T06:26:00+00:00",
+      "description": "Technical Audio Artist - UFC - 216964 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Technical Audio Artist - UFC Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Role ID 216964 Worker Type Regular Employee Studio/Department EA Studios - SPORTS Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. EA SPORTS is one of the most iconic brands in entertainment - connecting hundreds of millions around the world to the sports they love through a portfolio of industry-leading video games. The EA SPORTS UFC franchise offers the electrifying spectacle and entertainment of MMA for over 20 million players across the globe. It delivers fluid and responsive mixed martial arts through inventive gameplay technology. Located in Vancouver, British Columbia, the EA SPORTS UFC team is on a mission to become the world's greatest fighting game. If you're passionate about building immersive digital entertainment, this is the role of a lifetime. The Challenge Ahead As an Audio Technical Artist with UFC, you a re all about building the best possible systems and workflows, enabling your team to deliver the highest quality audio for a globally recognized AAA title. Your focus is on ensuring your title’s data-driven audio runtime systems and department are operating at peak performance. TAs are expected to assume ownership over any technical issues that arise on their project and bring them to resolution. You are a key component of the local and global audio communities, and identify risks, share solutions, seek help internally and externally and contribute with a positive, inclusive attitude. Responsibilities * Design and build audio runtime systems with visual programming and scripting languages * Create, extend and manage simple and complex audio assets and structures * Collaborate with teammates to develop audio standards, pipelines and shared systems * Support artists by understanding their needs and developing/improving their workflows * Optimize and debug runtime audio data to work and fit within modern console limitations * Document and communicate system designs, data structures, best practices, and project successes and risks to partner team members and the greater EA community Qualifications * Ideally at least 3 years of games production experience in a technical audio role. * A bachelor's degree (or equivalent) in a related field is desired. * Effective at communicating with different audiences: artists, engineers, managers. * Extensive experience with both visual programming and text-based scripting/coding languages, with professional experience in at least one language. * Experience in sound design, audio editing, acoustics, music production or any audio post-production are a benefit. * A solutions-provider, particularly as it pertains to testing and debugging technical issues. * A willingness to jump into the unknown and solve new problems; the ability to think creatively to resolve technical challenges and limitations. * Professional experience in either C++ or C# development on a game or engine technology is preferred Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$104,500 - $142,800 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of paid sick time, company top-up to EI/QPIP benefits up to 100% of base salary when you welcome a new child (12 weeks for maternity, and 4 weeks for parental/adoption leave), extended health/dental/vision coverage, life insurance, disability insurance, and retirement benefits to regular full-time employees. Certain roles may also be eligible for bonus and long-term cash programs. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 74884070 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
+      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
+        "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
+        "date_source": "board",
+        "employment_source": "board"
+      },
+      "sources": [
+        "ASGC",
+        "Hitmarker"
+      ],
+      "salary": "CAD $104,500 to $142,800 / year",
+      "salary_currency": "USD",
+      "duplicate_urls": [
+        "https://hitmarker.net/jobs/electronic-arts-technical-audio-artist-ufc-5796472",
+        "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "CAD $104,500 to $142,800 / year",
+        "currency": "CAD",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "comparison_note": "Published in CAD; no USD conversion assumed"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Audio Artist II - Apex Legends",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+      "ats": "ASGC",
+      "job_type": "Full-Time",
+      "location": "Vancouver, British Columbia, Canada",
+      "board_activated_on": "2026-12-09",
+      "date_posted": "2026-12-10T06:24:00+00:00",
+      "description": "Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends - 216971 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Location: Montreal State: Quebec Country: Canada Role ID 216971 Worker Type Temporary Employee Studio/Department EA Studios - EA Create Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. « Pour visualiser la description de poste en français, veuillez sélectionner le français dans le menu déroulant au haut de la page.» Role Overview EA Create is a collective of content production teams partnering with EA Studios game teams to provide outstanding visuals, audio and technology. Our teams consist of artists, engineers, technicians, designers and development directors. Worldwide, we combine our teams to form a global group of extraordinary individuals fueled by imagination and a unified passion for creating amazing visuals, sound and experiences. We are a diverse team, unified through collaboration, culture and craft. Create Audio is looking for an enthusiastic VO designer who will embrace our inclusive culture and share their hard-earned expertise to contribute to an incredible experience for our players. Our new team member will be passionate about the Apex universe and contributing in all areas of audio design and implementation, with a talent for creating immersive worlds and competitive gaming feedback. If this sounds like you, we look forward to seeing your resume and demo reel! Responsibilities Work with the Audio Director and the VO/Speech team to ensure that the final delivery matches the aesthetic of the game. Follow a schedule and submit work within required deadlines in partnership with production. Partner with the VO/Speech team to track recordings, review scripts, and contribute to speech editing, naming, and file organisation. Contribute to the editing and implementation of efforts, dialogue, and subtitles. Edit and implement audio assets directly in our audio tools and game engine (Miles and Source). Troubleshoot and help fix audio bugs. Requirements Two years or more of game audio or post-production experience. Speech/VO editing experience. Experience with perforce and game engines. Comfortable with modern audio equipment, and proficiency in at least one DAW (ProTools and Reaper preferred). Proficient in using game development tools, technology and pipelines (Wwise, FMOD, Perforce). Solid knowledge of PC hardware and software. Good technical thinker. Professional level of soft skills such as communication, prioritisation, proactivity Please provide a link for a demo reel in your application. We want to connect you with job opportunities that align with your interests, skills, and expertise. When you create an EA Careers Account and are logged into the portal, you can click “Get Recommendations” to view a curated list of job openings. These recommendations are enhanced by automated processing, including artificial intelligence, and take into account your skills and experience. However, all employment decisions are made by our hiring teams, not by automated systems. Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$67,000 - $92,700 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of sick time, and extended health/dental/vision coverage and basic life insurance. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 1449 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
+      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+        "posting_date_or_recency": "",
+        "date_source": "board",
+        "employment_source": "board"
+      },
+      "sources": [
+        "ASGC",
+        "Hitmarker"
+      ],
+      "salary": "CAD $67,000 to $92,700 / year",
+      "salary_currency": "USD",
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "CAD $67,000 to $92,700 / year",
+        "currency": "CAD",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "comparison_note": "Published in CAD; no USD conversion assumed"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Senior Audio Designer",
+      "company": "Highdive",
+      "url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+      "ats": "ASGC",
+      "job_type": "Full-Time",
+      "location": "Montreal",
+      "board_activated_on": "2026-12-09",
+      "date_posted": "2026-12-09T09:37:49-05:00",
+      "description": "Senior Audio Designer Contract: Fixed-Term (6 - 12 months) Role Overview We are seeking a highly versatile Senior Sound Designer to collaborate closely with our Audio Director and internal audio team. In this role, you will help shape and execute the game's overall audio vision. As a \"jack of all trades,\" you will touch every facet of sound—from original asset creation across diverse systems to Wwise/Unreal Engine implementation and technical support. Fixed-Term Contract (6-12 months) This is a fixed-term role created to support the audio production phase of an Unannounced Game through to its completion. The project is in a peak production period that requires additional audio capacity for a limited time. The studio does not have an ongoing need for this role once the project is delivered. - Project deliverable: Audio content and implementation up to completion in late 2027 Your Role: Creative Execution & Vision: Collaborate closely with the Audio Director to establish, refine, and champion the sonic identity of the project across gameplay, ambiences, music, cinematics, destructibles, animation and more. High-End Asset Creation: Design, iterate, and deliver AAA-quality sound effects, bespoke assets, and complex audio systems tailored to project pillars. Implementation & Technical Pipeline: Build, maintain, and optimize audio structures in Wwise and Unreal Engine, ensuring smooth integration and seamless gameplay execution. Team Support: Serve as a technical and creative resource for other sound designers, offering implementation support, and hands-on help across various tasks. Pre-Mixing & Quality Control: Perform thorough pre-mixing to balance levels, dynamic range, and frequency spectrums within Wwise/Unreal, setting up assets for a clean final mix. What we are looking for: 5+ years as Audio Designer Has shipped at least 2 AAA titles. Experienced Using Wwise. Experienced Using Audio DAWs. Motivated and great with communication. Experienced in audio integration and knowledge of scripting. Strong creative sound design skills that has great understanding of quality. Strong problem-solving skills. Great team player that treats everyone as equals. Has great skills Managing workload and make sure to hit deliverables. Comfortable working with Teammates remotely. Bonus Studied in Sound design school or program. Experience as Senior Audio designer before. Experience using Unreal Engine and new Tech. Worked with Jira. Justification des exigences linguistiques NetEase s'engage à favoriser un environnement de travail francophone pour ses employés au Québec. Tous les efforts ont été faits pour éviter d'exiger une langue autre que le français pour ce poste. Cependant, la maîtrise de l'anglais est essentielle pour ce poste, car l'employé devra communiquer régulièrement avec des collègues et des parties prenantes situés à l'extérieur du Québec, où l'anglais est la principale langue de communication entre les bureaux. Language Requirement Justification NetEase is committed to supporting a French-speaking workenvironment for its employees in Quebec. Every effort has been made to avoidrequiring a language other than French for this position. However, proficiency in English is essential for thisrole because the employee will be required to communicate regularly with colleagues and stakeholders located outside Quebec, where English is theprimary language of communication between offices.",
+      "direct_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+        "posting_date_or_recency": "2026-12-09T09:37:49-05:00",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "ASGC",
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "salary_currency": "USD",
+      "duplicate_urls": [
+        "https://gamejobs.co/Senior-Audio-Designer-at-Highdive"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
     {
       "title": "Audio Director",
       "company": "Keywords Studios",
@@ -16,7 +129,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "listing_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439-audio-director",
         "posting_date_or_recency": "2026-12-08T04:04:12.055Z",
         "date_source": "employer",
@@ -55,7 +168,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "listing_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
         "posting_date_or_recency": "2026-12-05T07:49:56.707Z",
         "date_source": "employer",
@@ -71,56 +184,20 @@
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
     {
-      "title": "Lead Audio Designer",
-      "company": "Companion Group Ltd",
-      "url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
-      "ats": "ASGC",
-      "job_type": "FULL TIME",
-      "location": "Remote; Remote , BE, DE",
-      "board_activated_on": "2026-11-26",
-      "date_posted": "2026-11-26",
-      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a fully remote studio with colleagues across the globe, we value and emphasise clear, continuous, and transparent communication as highly as technical skills. As a Lead Audio Designer, you'll define how multiplayer games sound and how they communicate with players. You will lead audio work and collaborate closely with engineers, designers and artists to create soundscapes that are immersive, informative and clear, even in the busiest multiplayer moments. Set and own the audio direction from pre-production through live service Design and implement audio for combat, abilities, characters, environments and UI Collaborate with engineers on audio systems, middleware integration, voice management and performance budgets Lead and mentor audio designers and manage external partners for music, VO and Foley Ensure audio clarity and readability in high-density multiplayer scenarios Plan audio for live content, events and updates Excellent communication, leadership and collaboration skills Strong problem-solving skills and attention to detail 7+ years of experience in game audio, including senior or lead roles Expert proficiency with Wwise or FMOD Experience implementing audio in Unreal Engine or a comparable engine Experience managing mix, prioritisation and voice limits in multiplayer games A reel demonstrating both sound design and implementation What makes you stand out Experience with UE's MetaSounds and Audio Mixer VO direction, including localised voice-over Scripting experience (e.g. Blueprints, Python, Lua) Experience with spatial audio German language skills",
-      "is_remote": true,
-      "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
-        "posting_date_or_recency": "2026-11-26",
-        "date_source": "employer",
-        "employment_source": "listing"
-      },
-      "sources": [
-        "ASGC"
-      ],
-      "duplicate_urls": [
-        "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new"
-      ],
-      "work_arrangement": "Remote in-state eligible",
-      "employment_category": "full_time",
-      "compensation": {
-        "nominal": "",
-        "period": "",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board"
-      },
-      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
-    },
-    {
       "title": "Audio QA Lead ",
       "company": "CD PROJEKT RED",
-      "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526",
+      "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
       "ats": "ASGC",
       "job_type": "Full-time",
       "location": "Warsaw, Masovian Voivodeship, Poland",
-      "board_activated_on": "2026-11-23",
+      "board_activated_on": "2026-12-02",
       "date_posted": "2026-12-02T11:05:11.052Z",
       "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for an Audio QA Lead to lead and develop our Audio QA capability within Shared Development. This is a central role supporting multiple projects at different stages of development, from early production through release and live updates. You will help projects deliver audio experiences that meet both technical requirements and creative intent. You will lead the Audio QA team, establish effective testing approaches, and work closely with project QA teams and partners across Audio, Development, Production, and Publishing. The Audio QA Lead contributes to project QA direction and owns Audio QA planning and execution within the discipline. You will balance the needs of individual projects with the opportunity to improve shared practices, visibility, and consistency across the studio. Responsibilities: Lead, mentor, and develop Audio Design QA Analysts, setting clear expectations, priorities, goals, and quality standards. Plan and coordinate Audio QA work across multiple projects, aligning coverage and resources with milestones, schedules, risks, and team capacity. Translate project QA direction into practical Audio QA strategies, test plans, coverage, and measurable quality expectations. Oversee testing across audio domains, including sound effects, music, dialogue, ambience, audio systems, and mixing. Ensure audio is evaluated for both technical functionality and creative goals, including gameplay readability, immersion, consistency, and emotional impact. Support the investigation of complex audio issues across assets, implementation, logic, and systems, using tools such as Wwise and Unreal Engine. Ensure audio issues are clearly reported, prioritized, followed up, and verified through resolution. Lead testing efforts for major audio features, establishing priorities, validation approaches, and suitable test environments. Maintain visibility of Audio QA status, coverage, risks, blockers, and readiness; provide reliable input to project milestone and release assessments. Identify quality risks, dependencies, and delivery concerns early, and work with project stakeholders to agree and follow through on mitigation plans. Collaborate with Sound Design, Music, Audio Programming, Development, Production, project QA, and Publishing to align quality expectations and drive solutions. Use testing results, issue trends, and stakeholder feedback to provide clear, data-informed quality recommendations. Improve Audio QA workflows, testing methodologies, tools, documentation, and reporting practices across projects. Support recruitment, onboarding, performance feedback, career development, and sustainable workload planning for the team. Share effective practices across projects and contribute to consistent Audio QA standards within Shared Development and the wider QA organization. Significant experience in game QA, audio, or a related development discipline, including responsibility for the quality of complex audio features throughout production. Experience leading, mentoring, or coordinating QA professionals, with the ability to set clear priorities and support people’s development. Strong understanding of interactive game audio, including sound effects, ambience, music, dialogue, and how they work together during gameplay. A critical ear and the ability to evaluate audio beyond basic functionality, considering consistency, balance, creative intent, and player experience. Experience creating and maintaining test strategies, test plans, and structured coverage for complex features. Familiarity with audio middleware such as Wwise and game engines such as Unreal Engine, with the ability to investigate implementation-related issues. Ability to assess quality risks and player impact, prioritize issues, and communicate clear recommendations. Experience providing detailed, constructive, and actionable feedback to both creative and technical specialists. Strong organizational skills and the ability to coordinate work across multiple projects and stakeholders. Clear communication and collaboration skills, including the confidence to raise concerns, challenge plans constructively, and follow through on decisions. Strong spoken and written English. A proactive, accountable approach to problem-solving and continuous improvement. Nice to Have A professional background in Sound Design, Technical Sound Design, or Audio Implementation. Experience shipping at least one PC or console game. Strong understanding of audio production fundamentals, including mixing, dynamics, and signal flow. Experience with digital audio workstations such as Reaper or Pro Tools. Experience with 3D or spatial audio and testing interactive music, dialogue, and ambience. Familiarity with accessibility and gameplay readability considerations, and evaluating audio across different hardware and playback environments. Experience coordinating testing with external QA teams or creating custom test maps and debug tools for audio validation. Work mode: Office-First: working primarily from the Warsaw headquarters in a full time or hybrid mode. Relocation is required. Relocation Support Relocation package — flight ticket, company apartment for your first month, relocating your pet and family, shipping your belongings. It’s all covered. Relocation assistance — processing your legalization operations for you and  tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Paid Leave — from 20 to 26 days of holiday per year, and paid sick leave. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation to choose from, which are also accessible for your partner and relatives. Life insurance — comprehensive pension and insurance plans to protect you and your loved ones. Annual screenings for cancer prevention covered by the company. Psychological and psychiatrist care — free mental health support and various well-being initiatives. Sports card — gain access to a wide number of sporting and fitness facilities across the city. Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majoritively paid by the company. Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. There’s always something to learn! REDs have access to the cafeteria platform through which they can receive subscription benefits, additional medical packages or vouchers and codes to shops, cinemas, and public transport reimbursement. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Healthy selections — ​​canteens. Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog . A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. Estimated pay range for this position: 23 900 – 32 800  PLN gross monthly. This role may be eligible for a long term incentive program (option to purchase CDPR stock after the vesting period). Final offers are dependent on job-related factors like experience and qualifications. Type of contract: Employment Contract (\"Umowa o pracę\"). If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. ",
-      "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526",
+      "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770747",
         "posting_date_or_recency": "2026-12-02T11:05:11.052Z",
         "date_source": "employer",
         "employment_source": "listing"
@@ -128,16 +205,19 @@
       "sources": [
         "ASGC",
         "GameJobs.co",
+        "Grackle HQ",
         "Hitmarker"
       ],
       "salary": "PLN zł23,900 to zł32,800 / month",
       "salary_currency": "USD",
       "duplicate_urls": [
         "https://gamejobs.co/Audio-QA-Lead-at-CD-Projekt-2172",
+        "https://gracklehq.com/rd/385407",
         "https://hitmarker.net/jobs/cd-projekt-red-audio-qa-lead-5682734",
         "https://hitmarker.net/jobs/cd-projekt-red-audio-qa-lead-5750746",
         "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526-audio-qa-lead-",
-        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-"
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770747"
       ],
       "employment_category": "full_time",
       "compensation": {
@@ -151,70 +231,38 @@
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
     {
-      "title": "Senior Gameplay AI  Audio Software Engineer",
-      "company": "2K",
-      "url": "https://job-boards.greenhouse.io/2k/jobs/8201826003",
+      "title": "Lead Audio Designer",
+      "company": "Companion Group Ltd",
+      "url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
       "ats": "ASGC",
-      "job_type": "Full-Time",
-      "location": "Vancouver, British Columbia, Canada",
-      "board_activated_on": "2026-11-19",
-      "date_posted": "2026-11-19T12:45:26-05:00",
-      "description": "WHO WE ARE Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate gamers who thrive on creative collaboration, technical excellence, and bold ideas. At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the ground up. If you’re ready to tackle unique challenges, leave your mark on a brand-new IP, and help shape the future of interactive sports entertainment, we want you on our team! WHAT WE NEED Our studio in Vancouver is seeking a Senior Audio / AI Software Engineer to join our development team in working on a new AAA Sports game. This role will partner with engineers from all game areas, audio artists, and designers. Within this role, you will be focused on writing new AI analysis logic, tools, and workflows to support the audio design team. WHAT YOU’LL DO Implement and debug core C++ game logic for audio features, such as dynamic crowd reactions, player-specific commentary, and contextual sound effects (SFX) Work closely with Gameplay Engineers (AI, Animation) and Audio Designers to integrate new audio systems with game behavior and animation pipelines Drive development of tools and workflows that leverage AI analysis to provide necessary data for the Audio team Contribute to a large, performant C++ codebase, participating in code reviews and embracing a culture of technical excellence and continuous improvement WHAT WILL MAKE YOU A GREAT FIT Bachelor’s degree in Computer Science, or equivalent experience 5+ years of professional experience, or significant academic/personal project experience, writing C++ code for gameplay systems or large-scale applications Proficiency in C++ and object-oriented programming is important, with a foundational understanding of game engine principles (ideally Unreal Engine) Familiarity with AI, game/team-based behavior systems, and a passion for sports is a strong plus Excellent 3D math and linear algebra skills A commitment to writing clean, well-documented, and efficient code, paired with the ability to clearly communicate technical concepts to non-technical partners (Art, Design, Production) BENEFICIAL QUALIFICATIONS Experience developing and shipping AAA games on Unreal Engine 4 and 5 Familiarity with Python and/or C# The pay range for this position in British Columbia at the start of employment is expected to be between $99,800 and $147,680 per Year. However, base pay offered is based on market location, and may vary further depending on individualized factors for job candidates, such as job-related knowledge, skills, experience, and other objective business considerations. Subject to those same considerations, the total compensation package for employees in regular roles may also include other elements, including a bonus and/or equity awards, in addition to a full range of medical, financial, and/ or other benefits, provided that temporary or intern roles will not be eligible for many of these payments or benefits. Details of participation in compensation and benefit plans (if applicable) will be provided if an employee receives an offer of employment. If hired the company reserves the right to modify base salary (as well as any other discretionary payment or compensation or benefit program) at any time, including for reasons related to individual performance, company or indivi dual department/team performance, and market factors. As an equal opportunity employer, we are committed to ensuring that qualified individuals with disabilities are p rovided reasonable accommodation to participate in the job application or interview process, to perform their essential job functions, and to receive other benefits and privileges of employment. Please contact us if you need reasonable accommodation. Please note t hat 2K Games and its studios never uses instant messaging apps or personal email accounts to contact prospective employees or conduct interviews and when emailing, only use 2K.com accounts.",
-      "direct_url": "https://job-boards.greenhouse.io/2k/jobs/8201826003",
+      "job_type": "FULL TIME",
+      "location": "Remote; Remote , BE, DE",
+      "board_activated_on": "2026-11-26",
+      "date_posted": "2026-11-26",
+      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a fully remote studio with colleagues across the globe, we value and emphasise clear, continuous, and transparent communication as highly as technical skills. As a Lead Audio Designer, you'll define how multiplayer games sound and how they communicate with players. You will lead audio work and collaborate closely with engineers, designers and artists to create soundscapes that are immersive, informative and clear, even in the busiest multiplayer moments. Set and own the audio direction from pre-production through live service Design and implement audio for combat, abilities, characters, environments and UI Collaborate with engineers on audio systems, middleware integration, voice management and performance budgets Lead and mentor audio designers and manage external partners for music, VO and Foley Ensure audio clarity and readability in high-density multiplayer scenarios Plan audio for live content, events and updates Excellent communication, leadership and collaboration skills Strong problem-solving skills and attention to detail 7+ years of experience in game audio, including senior or lead roles Expert proficiency with Wwise or FMOD Experience implementing audio in Unreal Engine or a comparable engine Experience managing mix, prioritisation and voice limits in multiplayer games A reel demonstrating both sound design and implementation What makes you stand out Experience with UE's MetaSounds and Audio Mixer VO direction, including localised voice-over Scripting experience (e.g. Blueprints, Python, Lua) Experience with spatial audio German language skills",
+      "is_remote": true,
+      "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://job-boards.greenhouse.io/2k/jobs/8201826003",
-        "posting_date_or_recency": "2026-11-19T12:45:26-05:00",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
+        "posting_date_or_recency": "2026-11-26",
         "date_source": "employer",
         "employment_source": "listing"
       },
       "sources": [
-        "ASGC",
-        "GameJobs.co",
-        "Hitmarker"
+        "ASGC"
       ],
-      "salary_currency": "USD",
       "duplicate_urls": [
-        "https://gamejobs.co/Senior-Gameplay-Audio-Software-Engineer-at-2K"
+        "https://companiongroupltd.recruitee.com/o/lead-audio-designer"
       ],
+      "work_arrangement": "Remote in-state eligible",
       "employment_category": "full_time",
       "compensation": {
         "nominal": "",
         "period": "",
         "source": "reputable_secondary_board",
         "source_label": "Reputable secondary board"
-      },
-      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
-    },
-    {
-      "title": "Technical Audio Artist - UFC",
-      "url": "https://hitmarker.net/jobs/electronic-arts-technical-audio-artist-ufc-5796472",
-      "company": "Electronic Arts",
-      "description": "Technical Audio Artist - UFC - 216964 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Technical Audio Artist - UFC Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Role ID 216964 Worker Type Regular Employee Studio/Department EA Studios - SPORTS Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. EA SPORTS is one of the most iconic brands in entertainment - connecting hundreds of millions around the world to the sports they love through a portfolio of industry-leading video games. The EA SPORTS UFC franchise offers the electrifying spectacle and entertainment of MMA for over 20 million players across the globe. It delivers fluid and responsive mixed martial arts through inventive gameplay technology. Located in Vancouver, British Columbia, the EA SPORTS UFC team is on a mission to become the world's greatest fighting game. If you're passionate about building immersive digital entertainment, this is the role of a lifetime. The Challenge Ahead As an Audio Technical Artist with UFC, you a re all about building the best possible systems and workflows, enabling your team to deliver the highest quality audio for a globally recognized AAA title. Your focus is on ensuring your title’s data-driven audio runtime systems and department are operating at peak performance. TAs are expected to assume ownership over any technical issues that arise on their project and bring them to resolution. You are a key component of the local and global audio communities, and identify risks, share solutions, seek help internally and externally and contribute with a positive, inclusive attitude. Responsibilities * Design and build audio runtime systems with visual programming and scripting languages * Create, extend and manage simple and complex audio assets and structures * Collaborate with teammates to develop audio standards, pipelines and shared systems * Support artists by understanding their needs and developing/improving their workflows * Optimize and debug runtime audio data to work and fit within modern console limitations * Document and communicate system designs, data structures, best practices, and project successes and risks to partner team members and the greater EA community Qualifications * Ideally at least 3 years of games production experience in a technical audio role. * A bachelor's degree (or equivalent) in a related field is desired. * Effective at communicating with different audiences: artists, engineers, managers. * Extensive experience with both visual programming and text-based scripting/coding languages, with professional experience in at least one language. * Experience in sound design, audio editing, acoustics, music production or any audio post-production are a benefit. * A solutions-provider, particularly as it pertains to testing and debugging technical issues. * A willingness to jump into the unknown and solve new problems; the ability to think creatively to resolve technical challenges and limitations. * Professional experience in either C++ or C# development on a game or engine technology is preferred Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$104,500 - $142,800 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of paid sick time, company top-up to EI/QPIP benefits up to 100% of base salary when you welcome a new child (12 weeks for maternity, and 4 weeks for parental/adoption leave), extended health/dental/vision coverage, life insurance, disability insurance, and retirement benefits to regular full-time employees. Certain roles may also be eligible for bonus and long-term cash programs. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 74884070 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
-      "ats": "Hitmarker",
-      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
-      "job_type": "Full Time",
-      "date_posted": "2026-12-09T06:26:00+00:00",
-      "location": "Vancouver, BC, Canada",
-      "salary": "CAD $104,500 to $142,800 / year",
-      "salary_currency": "USD",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
-        "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
-        "date_source": "board",
-        "employment_source": "board"
-      },
-      "employment_category": "full_time",
-      "compensation": {
-        "nominal": "CAD $104,500 to $142,800 / year",
-        "currency": "CAD",
-        "period": "annual",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "comparison_note": "Published in CAD; no USD conversion assumed"
       },
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
@@ -232,7 +280,7 @@
       "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -261,21 +309,97 @@
   ],
   "new_jobs": [
     {
-      "title": "Audio QA Lead ",
-      "company": "CD PROJEKT RED",
-      "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526",
+      "title": "Technical Audio Artist - UFC",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
       "ats": "ASGC",
-      "job_type": "Full-time",
-      "location": "Warsaw, Masovian Voivodeship, Poland",
-      "board_activated_on": "2026-11-23",
-      "date_posted": "2026-12-02T11:05:11.052Z",
-      "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for an Audio QA Lead to lead and develop our Audio QA capability within Shared Development. This is a central role supporting multiple projects at different stages of development, from early production through release and live updates. You will help projects deliver audio experiences that meet both technical requirements and creative intent. You will lead the Audio QA team, establish effective testing approaches, and work closely with project QA teams and partners across Audio, Development, Production, and Publishing. The Audio QA Lead contributes to project QA direction and owns Audio QA planning and execution within the discipline. You will balance the needs of individual projects with the opportunity to improve shared practices, visibility, and consistency across the studio. Responsibilities: Lead, mentor, and develop Audio Design QA Analysts, setting clear expectations, priorities, goals, and quality standards. Plan and coordinate Audio QA work across multiple projects, aligning coverage and resources with milestones, schedules, risks, and team capacity. Translate project QA direction into practical Audio QA strategies, test plans, coverage, and measurable quality expectations. Oversee testing across audio domains, including sound effects, music, dialogue, ambience, audio systems, and mixing. Ensure audio is evaluated for both technical functionality and creative goals, including gameplay readability, immersion, consistency, and emotional impact. Support the investigation of complex audio issues across assets, implementation, logic, and systems, using tools such as Wwise and Unreal Engine. Ensure audio issues are clearly reported, prioritized, followed up, and verified through resolution. Lead testing efforts for major audio features, establishing priorities, validation approaches, and suitable test environments. Maintain visibility of Audio QA status, coverage, risks, blockers, and readiness; provide reliable input to project milestone and release assessments. Identify quality risks, dependencies, and delivery concerns early, and work with project stakeholders to agree and follow through on mitigation plans. Collaborate with Sound Design, Music, Audio Programming, Development, Production, project QA, and Publishing to align quality expectations and drive solutions. Use testing results, issue trends, and stakeholder feedback to provide clear, data-informed quality recommendations. Improve Audio QA workflows, testing methodologies, tools, documentation, and reporting practices across projects. Support recruitment, onboarding, performance feedback, career development, and sustainable workload planning for the team. Share effective practices across projects and contribute to consistent Audio QA standards within Shared Development and the wider QA organization. Significant experience in game QA, audio, or a related development discipline, including responsibility for the quality of complex audio features throughout production. Experience leading, mentoring, or coordinating QA professionals, with the ability to set clear priorities and support people’s development. Strong understanding of interactive game audio, including sound effects, ambience, music, dialogue, and how they work together during gameplay. A critical ear and the ability to evaluate audio beyond basic functionality, considering consistency, balance, creative intent, and player experience. Experience creating and maintaining test strategies, test plans, and structured coverage for complex features. Familiarity with audio middleware such as Wwise and game engines such as Unreal Engine, with the ability to investigate implementation-related issues. Ability to assess quality risks and player impact, prioritize issues, and communicate clear recommendations. Experience providing detailed, constructive, and actionable feedback to both creative and technical specialists. Strong organizational skills and the ability to coordinate work across multiple projects and stakeholders. Clear communication and collaboration skills, including the confidence to raise concerns, challenge plans constructively, and follow through on decisions. Strong spoken and written English. A proactive, accountable approach to problem-solving and continuous improvement. Nice to Have A professional background in Sound Design, Technical Sound Design, or Audio Implementation. Experience shipping at least one PC or console game. Strong understanding of audio production fundamentals, including mixing, dynamics, and signal flow. Experience with digital audio workstations such as Reaper or Pro Tools. Experience with 3D or spatial audio and testing interactive music, dialogue, and ambience. Familiarity with accessibility and gameplay readability considerations, and evaluating audio across different hardware and playback environments. Experience coordinating testing with external QA teams or creating custom test maps and debug tools for audio validation. Work mode: Office-First: working primarily from the Warsaw headquarters in a full time or hybrid mode. Relocation is required. Relocation Support Relocation package — flight ticket, company apartment for your first month, relocating your pet and family, shipping your belongings. It’s all covered. Relocation assistance — processing your legalization operations for you and  tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Paid Leave — from 20 to 26 days of holiday per year, and paid sick leave. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation to choose from, which are also accessible for your partner and relatives. Life insurance — comprehensive pension and insurance plans to protect you and your loved ones. Annual screenings for cancer prevention covered by the company. Psychological and psychiatrist care — free mental health support and various well-being initiatives. Sports card — gain access to a wide number of sporting and fitness facilities across the city. Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majoritively paid by the company. Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. There’s always something to learn! REDs have access to the cafeteria platform through which they can receive subscription benefits, additional medical packages or vouchers and codes to shops, cinemas, and public transport reimbursement. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Healthy selections — ​​canteens. Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog . A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. Estimated pay range for this position: 23 900 – 32 800  PLN gross monthly. This role may be eligible for a long term incentive program (option to purchase CDPR stock after the vesting period). Final offers are dependent on job-related factors like experience and qualifications. Type of contract: Employment Contract (\"Umowa o pracę\"). If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. ",
-      "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526",
+      "job_type": "Full-Time",
+      "location": "Vancouver, British Columbia, Canada",
+      "board_activated_on": "2026-12-10",
+      "date_posted": "2026-12-09T06:26:00+00:00",
+      "description": "Technical Audio Artist - UFC - 216964 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Technical Audio Artist - UFC Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Role ID 216964 Worker Type Regular Employee Studio/Department EA Studios - SPORTS Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. EA SPORTS is one of the most iconic brands in entertainment - connecting hundreds of millions around the world to the sports they love through a portfolio of industry-leading video games. The EA SPORTS UFC franchise offers the electrifying spectacle and entertainment of MMA for over 20 million players across the globe. It delivers fluid and responsive mixed martial arts through inventive gameplay technology. Located in Vancouver, British Columbia, the EA SPORTS UFC team is on a mission to become the world's greatest fighting game. If you're passionate about building immersive digital entertainment, this is the role of a lifetime. The Challenge Ahead As an Audio Technical Artist with UFC, you a re all about building the best possible systems and workflows, enabling your team to deliver the highest quality audio for a globally recognized AAA title. Your focus is on ensuring your title’s data-driven audio runtime systems and department are operating at peak performance. TAs are expected to assume ownership over any technical issues that arise on their project and bring them to resolution. You are a key component of the local and global audio communities, and identify risks, share solutions, seek help internally and externally and contribute with a positive, inclusive attitude. Responsibilities * Design and build audio runtime systems with visual programming and scripting languages * Create, extend and manage simple and complex audio assets and structures * Collaborate with teammates to develop audio standards, pipelines and shared systems * Support artists by understanding their needs and developing/improving their workflows * Optimize and debug runtime audio data to work and fit within modern console limitations * Document and communicate system designs, data structures, best practices, and project successes and risks to partner team members and the greater EA community Qualifications * Ideally at least 3 years of games production experience in a technical audio role. * A bachelor's degree (or equivalent) in a related field is desired. * Effective at communicating with different audiences: artists, engineers, managers. * Extensive experience with both visual programming and text-based scripting/coding languages, with professional experience in at least one language. * Experience in sound design, audio editing, acoustics, music production or any audio post-production are a benefit. * A solutions-provider, particularly as it pertains to testing and debugging technical issues. * A willingness to jump into the unknown and solve new problems; the ability to think creatively to resolve technical challenges and limitations. * Professional experience in either C++ or C# development on a game or engine technology is preferred Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$104,500 - $142,800 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of paid sick time, company top-up to EI/QPIP benefits up to 100% of base salary when you welcome a new child (12 weeks for maternity, and 4 weeks for parental/adoption leave), extended health/dental/vision coverage, life insurance, disability insurance, and retirement benefits to regular full-time employees. Certain roles may also be eligible for bonus and long-term cash programs. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 74884070 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
+      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
-        "posting_date_or_recency": "2026-12-02T11:05:11.052Z",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
+        "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
+        "date_source": "board",
+        "employment_source": "board"
+      },
+      "sources": [
+        "ASGC",
+        "Hitmarker"
+      ],
+      "salary": "CAD $104,500 to $142,800 / year",
+      "salary_currency": "USD",
+      "duplicate_urls": [
+        "https://hitmarker.net/jobs/electronic-arts-technical-audio-artist-ufc-5796472",
+        "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "CAD $104,500 to $142,800 / year",
+        "currency": "CAD",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "comparison_note": "Published in CAD; no USD conversion assumed"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Audio Artist II - Apex Legends",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+      "ats": "ASGC",
+      "job_type": "Full-Time",
+      "location": "Vancouver, British Columbia, Canada",
+      "board_activated_on": "2026-12-09",
+      "date_posted": "2026-12-10T06:24:00+00:00",
+      "description": "Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends - 216971 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Location: Montreal State: Quebec Country: Canada Role ID 216971 Worker Type Temporary Employee Studio/Department EA Studios - EA Create Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. « Pour visualiser la description de poste en français, veuillez sélectionner le français dans le menu déroulant au haut de la page.» Role Overview EA Create is a collective of content production teams partnering with EA Studios game teams to provide outstanding visuals, audio and technology. Our teams consist of artists, engineers, technicians, designers and development directors. Worldwide, we combine our teams to form a global group of extraordinary individuals fueled by imagination and a unified passion for creating amazing visuals, sound and experiences. We are a diverse team, unified through collaboration, culture and craft. Create Audio is looking for an enthusiastic VO designer who will embrace our inclusive culture and share their hard-earned expertise to contribute to an incredible experience for our players. Our new team member will be passionate about the Apex universe and contributing in all areas of audio design and implementation, with a talent for creating immersive worlds and competitive gaming feedback. If this sounds like you, we look forward to seeing your resume and demo reel! Responsibilities Work with the Audio Director and the VO/Speech team to ensure that the final delivery matches the aesthetic of the game. Follow a schedule and submit work within required deadlines in partnership with production. Partner with the VO/Speech team to track recordings, review scripts, and contribute to speech editing, naming, and file organisation. Contribute to the editing and implementation of efforts, dialogue, and subtitles. Edit and implement audio assets directly in our audio tools and game engine (Miles and Source). Troubleshoot and help fix audio bugs. Requirements Two years or more of game audio or post-production experience. Speech/VO editing experience. Experience with perforce and game engines. Comfortable with modern audio equipment, and proficiency in at least one DAW (ProTools and Reaper preferred). Proficient in using game development tools, technology and pipelines (Wwise, FMOD, Perforce). Solid knowledge of PC hardware and software. Good technical thinker. Professional level of soft skills such as communication, prioritisation, proactivity Please provide a link for a demo reel in your application. We want to connect you with job opportunities that align with your interests, skills, and expertise. When you create an EA Careers Account and are logged into the portal, you can click “Get Recommendations” to view a curated list of job openings. These recommendations are enhanced by automated processing, including artificial intelligence, and take into account your skills and experience. However, all employment decisions are made by our hiring teams, not by automated systems. Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$67,000 - $92,700 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of sick time, and extended health/dental/vision coverage and basic life insurance. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 1449 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
+      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
+        "posting_date_or_recency": "",
+        "date_source": "board",
+        "employment_source": "board"
+      },
+      "sources": [
+        "ASGC",
+        "Hitmarker"
+      ],
+      "salary": "CAD $67,000 to $92,700 / year",
+      "salary_currency": "USD",
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "CAD $67,000 to $92,700 / year",
+        "currency": "CAD",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "comparison_note": "Published in CAD; no USD conversion assumed"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Senior Audio Designer",
+      "company": "Highdive",
+      "url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+      "ats": "ASGC",
+      "job_type": "Full-Time",
+      "location": "Montreal",
+      "board_activated_on": "2026-12-09",
+      "date_posted": "2026-12-09T09:37:49-05:00",
+      "description": "Senior Audio Designer Contract: Fixed-Term (6 - 12 months) Role Overview We are seeking a highly versatile Senior Sound Designer to collaborate closely with our Audio Director and internal audio team. In this role, you will help shape and execute the game's overall audio vision. As a \"jack of all trades,\" you will touch every facet of sound—from original asset creation across diverse systems to Wwise/Unreal Engine implementation and technical support. Fixed-Term Contract (6-12 months) This is a fixed-term role created to support the audio production phase of an Unannounced Game through to its completion. The project is in a peak production period that requires additional audio capacity for a limited time. The studio does not have an ongoing need for this role once the project is delivered. - Project deliverable: Audio content and implementation up to completion in late 2027 Your Role: Creative Execution & Vision: Collaborate closely with the Audio Director to establish, refine, and champion the sonic identity of the project across gameplay, ambiences, music, cinematics, destructibles, animation and more. High-End Asset Creation: Design, iterate, and deliver AAA-quality sound effects, bespoke assets, and complex audio systems tailored to project pillars. Implementation & Technical Pipeline: Build, maintain, and optimize audio structures in Wwise and Unreal Engine, ensuring smooth integration and seamless gameplay execution. Team Support: Serve as a technical and creative resource for other sound designers, offering implementation support, and hands-on help across various tasks. Pre-Mixing & Quality Control: Perform thorough pre-mixing to balance levels, dynamic range, and frequency spectrums within Wwise/Unreal, setting up assets for a clean final mix. What we are looking for: 5+ years as Audio Designer Has shipped at least 2 AAA titles. Experienced Using Wwise. Experienced Using Audio DAWs. Motivated and great with communication. Experienced in audio integration and knowledge of scripting. Strong creative sound design skills that has great understanding of quality. Strong problem-solving skills. Great team player that treats everyone as equals. Has great skills Managing workload and make sure to hit deliverables. Comfortable working with Teammates remotely. Bonus Studied in Sound design school or program. Experience as Senior Audio designer before. Experience using Unreal Engine and new Tech. Worked with Jira. Justification des exigences linguistiques NetEase s'engage à favoriser un environnement de travail francophone pour ses employés au Québec. Tous les efforts ont été faits pour éviter d'exiger une langue autre que le français pour ce poste. Cependant, la maîtrise de l'anglais est essentielle pour ce poste, car l'employé devra communiquer régulièrement avec des collègues et des parties prenantes situés à l'extérieur du Québec, où l'anglais est la principale langue de communication entre les bureaux. Language Requirement Justification NetEase is committed to supporting a French-speaking workenvironment for its employees in Quebec. Every effort has been made to avoidrequiring a language other than French for this position. However, proficiency in English is essential for thisrole because the employee will be required to communicate regularly with colleagues and stakeholders located outside Quebec, where English is theprimary language of communication between offices.",
+      "direct_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
+        "posting_date_or_recency": "2026-12-09T09:37:49-05:00",
         "date_source": "employer",
         "employment_source": "listing"
       },
@@ -284,14 +408,54 @@
         "GameJobs.co",
         "Hitmarker"
       ],
+      "salary_currency": "USD",
+      "duplicate_urls": [
+        "https://gamejobs.co/Senior-Audio-Designer-at-Highdive"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Audio QA Lead ",
+      "company": "CD PROJEKT RED",
+      "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
+      "ats": "ASGC",
+      "job_type": "Full-time",
+      "location": "Warsaw, Masovian Voivodeship, Poland",
+      "board_activated_on": "2026-12-02",
+      "date_posted": "2026-12-02T11:05:11.052Z",
+      "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for an Audio QA Lead to lead and develop our Audio QA capability within Shared Development. This is a central role supporting multiple projects at different stages of development, from early production through release and live updates. You will help projects deliver audio experiences that meet both technical requirements and creative intent. You will lead the Audio QA team, establish effective testing approaches, and work closely with project QA teams and partners across Audio, Development, Production, and Publishing. The Audio QA Lead contributes to project QA direction and owns Audio QA planning and execution within the discipline. You will balance the needs of individual projects with the opportunity to improve shared practices, visibility, and consistency across the studio. Responsibilities: Lead, mentor, and develop Audio Design QA Analysts, setting clear expectations, priorities, goals, and quality standards. Plan and coordinate Audio QA work across multiple projects, aligning coverage and resources with milestones, schedules, risks, and team capacity. Translate project QA direction into practical Audio QA strategies, test plans, coverage, and measurable quality expectations. Oversee testing across audio domains, including sound effects, music, dialogue, ambience, audio systems, and mixing. Ensure audio is evaluated for both technical functionality and creative goals, including gameplay readability, immersion, consistency, and emotional impact. Support the investigation of complex audio issues across assets, implementation, logic, and systems, using tools such as Wwise and Unreal Engine. Ensure audio issues are clearly reported, prioritized, followed up, and verified through resolution. Lead testing efforts for major audio features, establishing priorities, validation approaches, and suitable test environments. Maintain visibility of Audio QA status, coverage, risks, blockers, and readiness; provide reliable input to project milestone and release assessments. Identify quality risks, dependencies, and delivery concerns early, and work with project stakeholders to agree and follow through on mitigation plans. Collaborate with Sound Design, Music, Audio Programming, Development, Production, project QA, and Publishing to align quality expectations and drive solutions. Use testing results, issue trends, and stakeholder feedback to provide clear, data-informed quality recommendations. Improve Audio QA workflows, testing methodologies, tools, documentation, and reporting practices across projects. Support recruitment, onboarding, performance feedback, career development, and sustainable workload planning for the team. Share effective practices across projects and contribute to consistent Audio QA standards within Shared Development and the wider QA organization. Significant experience in game QA, audio, or a related development discipline, including responsibility for the quality of complex audio features throughout production. Experience leading, mentoring, or coordinating QA professionals, with the ability to set clear priorities and support people’s development. Strong understanding of interactive game audio, including sound effects, ambience, music, dialogue, and how they work together during gameplay. A critical ear and the ability to evaluate audio beyond basic functionality, considering consistency, balance, creative intent, and player experience. Experience creating and maintaining test strategies, test plans, and structured coverage for complex features. Familiarity with audio middleware such as Wwise and game engines such as Unreal Engine, with the ability to investigate implementation-related issues. Ability to assess quality risks and player impact, prioritize issues, and communicate clear recommendations. Experience providing detailed, constructive, and actionable feedback to both creative and technical specialists. Strong organizational skills and the ability to coordinate work across multiple projects and stakeholders. Clear communication and collaboration skills, including the confidence to raise concerns, challenge plans constructively, and follow through on decisions. Strong spoken and written English. A proactive, accountable approach to problem-solving and continuous improvement. Nice to Have A professional background in Sound Design, Technical Sound Design, or Audio Implementation. Experience shipping at least one PC or console game. Strong understanding of audio production fundamentals, including mixing, dynamics, and signal flow. Experience with digital audio workstations such as Reaper or Pro Tools. Experience with 3D or spatial audio and testing interactive music, dialogue, and ambience. Familiarity with accessibility and gameplay readability considerations, and evaluating audio across different hardware and playback environments. Experience coordinating testing with external QA teams or creating custom test maps and debug tools for audio validation. Work mode: Office-First: working primarily from the Warsaw headquarters in a full time or hybrid mode. Relocation is required. Relocation Support Relocation package — flight ticket, company apartment for your first month, relocating your pet and family, shipping your belongings. It’s all covered. Relocation assistance — processing your legalization operations for you and  tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Paid Leave — from 20 to 26 days of holiday per year, and paid sick leave. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation to choose from, which are also accessible for your partner and relatives. Life insurance — comprehensive pension and insurance plans to protect you and your loved ones. Annual screenings for cancer prevention covered by the company. Psychological and psychiatrist care — free mental health support and various well-being initiatives. Sports card — gain access to a wide number of sporting and fitness facilities across the city. Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majoritively paid by the company. Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. There’s always something to learn! REDs have access to the cafeteria platform through which they can receive subscription benefits, additional medical packages or vouchers and codes to shops, cinemas, and public transport reimbursement. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Healthy selections — ​​canteens. Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog . A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. Estimated pay range for this position: 23 900 – 32 800  PLN gross monthly. This role may be eligible for a long term incentive program (option to purchase CDPR stock after the vesting period). Final offers are dependent on job-related factors like experience and qualifications. Type of contract: Employment Contract (\"Umowa o pracę\"). If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. ",
+      "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-11",
+        "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770747",
+        "posting_date_or_recency": "2026-12-02T11:05:11.052Z",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "ASGC",
+        "GameJobs.co",
+        "Grackle HQ",
+        "Hitmarker"
+      ],
       "salary": "PLN zł23,900 to zł32,800 / month",
       "salary_currency": "USD",
       "duplicate_urls": [
         "https://gamejobs.co/Audio-QA-Lead-at-CD-Projekt-2172",
+        "https://gracklehq.com/rd/385407",
         "https://hitmarker.net/jobs/cd-projekt-red-audio-qa-lead-5682734",
         "https://hitmarker.net/jobs/cd-projekt-red-audio-qa-lead-5750746",
         "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163184526-audio-qa-lead-",
-        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-"
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770747"
       ],
       "employment_category": "full_time",
       "compensation": {
@@ -305,75 +469,40 @@
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
     {
-      "title": "Technical Audio Artist - UFC",
-      "url": "https://hitmarker.net/jobs/electronic-arts-technical-audio-artist-ufc-5796472",
-      "company": "Electronic Arts",
-      "description": "Technical Audio Artist - UFC - 216964 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Technical Audio Artist - UFC Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Role ID 216964 Worker Type Regular Employee Studio/Department EA Studios - SPORTS Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. EA SPORTS is one of the most iconic brands in entertainment - connecting hundreds of millions around the world to the sports they love through a portfolio of industry-leading video games. The EA SPORTS UFC franchise offers the electrifying spectacle and entertainment of MMA for over 20 million players across the globe. It delivers fluid and responsive mixed martial arts through inventive gameplay technology. Located in Vancouver, British Columbia, the EA SPORTS UFC team is on a mission to become the world's greatest fighting game. If you're passionate about building immersive digital entertainment, this is the role of a lifetime. The Challenge Ahead As an Audio Technical Artist with UFC, you a re all about building the best possible systems and workflows, enabling your team to deliver the highest quality audio for a globally recognized AAA title. Your focus is on ensuring your title’s data-driven audio runtime systems and department are operating at peak performance. TAs are expected to assume ownership over any technical issues that arise on their project and bring them to resolution. You are a key component of the local and global audio communities, and identify risks, share solutions, seek help internally and externally and contribute with a positive, inclusive attitude. Responsibilities * Design and build audio runtime systems with visual programming and scripting languages * Create, extend and manage simple and complex audio assets and structures * Collaborate with teammates to develop audio standards, pipelines and shared systems * Support artists by understanding their needs and developing/improving their workflows * Optimize and debug runtime audio data to work and fit within modern console limitations * Document and communicate system designs, data structures, best practices, and project successes and risks to partner team members and the greater EA community Qualifications * Ideally at least 3 years of games production experience in a technical audio role. * A bachelor's degree (or equivalent) in a related field is desired. * Effective at communicating with different audiences: artists, engineers, managers. * Extensive experience with both visual programming and text-based scripting/coding languages, with professional experience in at least one language. * Experience in sound design, audio editing, acoustics, music production or any audio post-production are a benefit. * A solutions-provider, particularly as it pertains to testing and debugging technical issues. * A willingness to jump into the unknown and solve new problems; the ability to think creatively to resolve technical challenges and limitations. * Professional experience in either C++ or C# development on a game or engine technology is preferred Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$104,500 - $142,800 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of paid sick time, company top-up to EI/QPIP benefits up to 100% of base salary when you welcome a new child (12 weeks for maternity, and 4 weeks for parental/adoption leave), extended health/dental/vision coverage, life insurance, disability insurance, and retirement benefits to regular full-time employees. Certain roles may also be eligible for bonus and long-term cash programs. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 74884070 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
-      "ats": "Hitmarker",
-      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
-      "job_type": "Full Time",
-      "date_posted": "2026-12-09T06:26:00+00:00",
-      "location": "Vancouver, BC, Canada",
-      "salary": "CAD $104,500 to $142,800 / year",
-      "salary_currency": "USD",
+      "title": "Lead Audio Designer",
+      "company": "Companion Group Ltd",
+      "url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
+      "ats": "ASGC",
+      "job_type": "FULL TIME",
+      "location": "Remote; Remote , BE, DE",
+      "board_activated_on": "2026-11-26",
+      "date_posted": "2026-11-26",
+      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a fully remote studio with colleagues across the globe, we value and emphasise clear, continuous, and transparent communication as highly as technical skills. As a Lead Audio Designer, you'll define how multiplayer games sound and how they communicate with players. You will lead audio work and collaborate closely with engineers, designers and artists to create soundscapes that are immersive, informative and clear, even in the busiest multiplayer moments. Set and own the audio direction from pre-production through live service Design and implement audio for combat, abilities, characters, environments and UI Collaborate with engineers on audio systems, middleware integration, voice management and performance budgets Lead and mentor audio designers and manage external partners for music, VO and Foley Ensure audio clarity and readability in high-density multiplayer scenarios Plan audio for live content, events and updates Excellent communication, leadership and collaboration skills Strong problem-solving skills and attention to detail 7+ years of experience in game audio, including senior or lead roles Expert proficiency with Wwise or FMOD Experience implementing audio in Unreal Engine or a comparable engine Experience managing mix, prioritisation and voice limits in multiplayer games A reel demonstrating both sound design and implementation What makes you stand out Experience with UE's MetaSounds and Audio Mixer VO direction, including localised voice-over Scripting experience (e.g. Blueprints, Python, Lua) Experience with spatial audio German language skills",
+      "is_remote": true,
+      "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
-        "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
-        "date_source": "board",
-        "employment_source": "board"
+        "checked_on": "2026-12-11",
+        "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
+        "posting_date_or_recency": "2026-11-26",
+        "date_source": "employer",
+        "employment_source": "listing"
       },
-      "employment_category": "full_time",
-      "compensation": {
-        "nominal": "CAD $104,500 to $142,800 / year",
-        "currency": "CAD",
-        "period": "annual",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "comparison_note": "Published in CAD; no USD conversion assumed"
-      },
-      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
-    },
-    {
-      "title": "Audio Engineer - (Part Time - On Call) - Los Angeles",
-      "url": "https://hitmarker.net/jobs/side-audio-engineer-part-time-on-call-los-angeles-5797268",
-      "company": "Side",
-      "description": "Audio Engineer - (Part Time - On Call) - Los Angeles - Side",
-      "ats": "Hitmarker",
-      "direct_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
-      "job_type": "Full Time",
-      "date_posted": "2026-12-08T00:00:00+00:00",
-      "location": "Los Angeles, CA, USA",
-      "salary": "USD $30 / hour",
-      "salary_currency": "USD",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-10",
-        "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
-        "posting_date_or_recency": "",
-        "date_source": "board",
-        "employment_source": "board"
-      },
-      "distance_miles": 56.8,
       "sources": [
-        "GameJobs.co",
-        "Hitmarker"
+        "ASGC"
       ],
       "duplicate_urls": [
-        "https://apply.workable.com/sideinc/j/AC65EE6E96",
-        "https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side"
+        "https://companiongroupltd.recruitee.com/o/lead-audio-designer"
       ],
-      "employment_category": "part_time",
+      "work_arrangement": "Remote in-state eligible",
+      "employment_category": "full_time",
       "compensation": {
-        "nominal": "USD $30 / hour",
-        "period": "hourly",
+        "nominal": "",
+        "period": "",
         "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "currency": "USD",
-        "hourly_min": 30.0,
-        "hourly_max": 30.0
-      }
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     }
   ]
 }

@@ -1,8 +1,44 @@
 {
-  "scraped_at": "2026-12-10 04:09 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-11 06:37 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "LONG BEACH COMMUNITY COLLEGE DISTRICT",
+      "title": "PT Faculty POOL - Television and Emerging Media",
+      "location": "Long Beach, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=684fdbdbb57effa3",
+      "direct_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+      "company_url": "https://www.indeed.com/cmp/Long-Beach-Community-College-District",
+      "date_posted": "2026-12-09",
+      "description": "**PT FACULTY POOL - TELEVISION AND EMERGING MEDIA**\n  \n**LONG BEACH CITY COLLEGE**\n\n  \n\n**ABOUT THE POSITON**\n\nThe teaching assignment may be at the Liberal Arts campus, the Trade, Technology and Community Learning campus or other college teaching locations. The assignment may be day, evening, weekend, online or off campus and is subject to change as needed. Part-time faculty positions are as needed positions and do not accrue rights to tenure. Part-time faculty positions offer flexible hours and the opportunity to assist a diverse group of adult students in achieving their educational goals. As one of the most diverse community college districts in southern California, we offer a wide range of opportunities in transfer, general education, vocational and occupational programs.\n\n  \n\n**COLLEGE MISSION**\n\nLong Beach City College is committed to providing equitable student learning and achievement, academic excellence, and workforce development by delivering high quality educational programs and support services to our diverse communities. *We are Purposeful, Focused, Nurturing, Connected and Respectful.*\n\n* **Equal Employment Opportunity Plan**\n* **Strategic Plan**\n* **Office of the Superintendent President**\n  \n\n  \n\nAtLong Beach City College, we celebrate equity, diversity and ensure a positive and inclusive working environment for all college students, faculty, staff, and administrators. We believe diversity fosters awareness, promotes mutual understanding and respect, and provides suitable role models for our students. We are committed to the principles of equal employment opportunity and to hiring qualified applicants who are dedicated to student learning and success.\n\n**Duties**\n----------\n\nThe College seeks candidates who exhibit an understanding and commitment to the community college mission, and who have a passion for commitment to student success. The position encompasses the following professional responsibilities and competencies:\n\n**SERVICE**\n\n* Commitment to serving the needs of the student, department, college, and community.\n* Collaboration across disciplines and utilization of student support resources.\n* May participate in department, division, college committees, and participatory governance activities.\n* May participate in curriculum and program development.\n* Work collegially and collaboratively within the college community.\n* Participation in ongoing professional development.\n\n**TEACHING**\n\n* Ability to create a dynamic learning environment that values instructor/student interaction.\n* Ability to effectively engage with and facilitate authentic learning for students of diverse backgrounds, cultures, and experiences.\n* Ability to adapt teaching pedagogy to the knowledge of each individual and class.\n* Ability to self-reflect and respond to an evidence-based assessment of student learning.\n* Demonstrated experience and commitment to integrating new technologies into the learning process, including but not limited to interactive technologies for on campus and on-line courses.\n* Ability to communicate effectively orally and in writing.\n\n**Qualifications**\n------------------\n\n**MINIMUM QUALIFICATIONS:**\n\n* Any bachelor's degree and two years of professional experience, or any associate degree and six years of professional experience; **OR,**\n\n* Hold a valid credential to teach in the discipline; **OR,**\n\n* The equivalent **AND**,\n\n* Evidence of a sensitivity, understanding, and ability to manage the classroom environment AND effectively provide instruction to community college students of diverse academic, socioeconomic, cultural, disability, and ethnic backgrounds.\n\n**DESIRABLE QUALIFICATIONS:**\n\n* Prior work with High School Students and/or college students\n\n* Ability to teach \"Intro to TV & Media Production\" classes. **AND/OR**\n\n* Muliple camera directing experience with live special events. **AND/OR**\n\n* Ability to teach audio production classes.\n\n**Additional Information**\n--------------------------\n\n**PHYSICAL AND MENTAL DEMANDS**\n  \nThe physical and mental demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this class. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n**Physical Demands**\n\nWhile performing the duties of this job, the employee is regularly required to sit, stand, walk, and speak or hear in classrooms, offices, and campus spaces. Frequently uses hands and fingers for keyboarding, writing, and instructional technology. Occasionally required to reach, stoop, bend, or lift and carry instructional materials or equipment weighing up to 15–20 pounds.\n\n  \n\n**Mental Demands**\n\nWhile performing the duties of this class, the employee is required to sustained concentration, analytical reasoning, and effective written and oral communication. Must manage multiple priorities and deadlines, exercise independent judgment, maintain confidentiality of student and institutional records, and adapt to changing instructional or campus situations.\n\n  \n**WORK ENVIRONMENT**\n  \nWork is performed primarily in a higher education setting across classrooms, offices, and/or online learning platforms, with frequent computer use and periods of sitting and standing. Standard hours vary by instructional schedule, office hours, and department meetings, with occasional evening, weekend, or off-campus/travel commitments for events, fieldwork, or conferences. The role requires independent organization, attention to detail, and meeting recurring academic deadlines throughout the term.  \n  \n  \n  \n  \n\n**REQUIRED APPLICATION MATERIALS**\n\n* A Long Beach Community College District application.\n* A current resume.\n* **ALL graduate and undergraduate transcripts**, showing school name, all college coursework, degree title and conferral date. This includes transcripts for any and all for the following degrees, BA/BS, MA/MS and above (Ed.D, Ph,D, etc.) and ",
+      "salary": "$79.97–$102.16/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "PART TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "valid_through": "2027-01-29",
+      "listing_verification": {
+        "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+        "checked_on": "2026-12-11",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-09"
+      },
+      "distance_miles": 57.5,
+      "employment_category": "part_time",
+      "compensation": {
+        "nominal": "$79.97–$102.16/hr",
+        "period": "hourly",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "hourly_min": 79.97,
+        "hourly_max": 102.16
+      }
+    },
     {
       "company": "The Los Angeles Film School",
       "title": "Administrative Assistant - Audio & Music Production",
@@ -22,7 +58,7 @@
       "ats": "Indeed",
       "listing_verification": {
         "listing_url": "https://lafilm.exacthire.com/job/213227?source=335",
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "status": "verified",
         "posting_date_or_recency": "2026-12-02"
       },
@@ -40,5 +76,42 @@
       "distance_miles": 56.8
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "LONG BEACH COMMUNITY COLLEGE DISTRICT",
+      "title": "PT Faculty POOL - Television and Emerging Media",
+      "location": "Long Beach, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=684fdbdbb57effa3",
+      "direct_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+      "company_url": "https://www.indeed.com/cmp/Long-Beach-Community-College-District",
+      "date_posted": "2026-12-09",
+      "description": "**PT FACULTY POOL - TELEVISION AND EMERGING MEDIA**\n  \n**LONG BEACH CITY COLLEGE**\n\n  \n\n**ABOUT THE POSITON**\n\nThe teaching assignment may be at the Liberal Arts campus, the Trade, Technology and Community Learning campus or other college teaching locations. The assignment may be day, evening, weekend, online or off campus and is subject to change as needed. Part-time faculty positions are as needed positions and do not accrue rights to tenure. Part-time faculty positions offer flexible hours and the opportunity to assist a diverse group of adult students in achieving their educational goals. As one of the most diverse community college districts in southern California, we offer a wide range of opportunities in transfer, general education, vocational and occupational programs.\n\n  \n\n**COLLEGE MISSION**\n\nLong Beach City College is committed to providing equitable student learning and achievement, academic excellence, and workforce development by delivering high quality educational programs and support services to our diverse communities. *We are Purposeful, Focused, Nurturing, Connected and Respectful.*\n\n* **Equal Employment Opportunity Plan**\n* **Strategic Plan**\n* **Office of the Superintendent President**\n  \n\n  \n\nAtLong Beach City College, we celebrate equity, diversity and ensure a positive and inclusive working environment for all college students, faculty, staff, and administrators. We believe diversity fosters awareness, promotes mutual understanding and respect, and provides suitable role models for our students. We are committed to the principles of equal employment opportunity and to hiring qualified applicants who are dedicated to student learning and success.\n\n**Duties**\n----------\n\nThe College seeks candidates who exhibit an understanding and commitment to the community college mission, and who have a passion for commitment to student success. The position encompasses the following professional responsibilities and competencies:\n\n**SERVICE**\n\n* Commitment to serving the needs of the student, department, college, and community.\n* Collaboration across disciplines and utilization of student support resources.\n* May participate in department, division, college committees, and participatory governance activities.\n* May participate in curriculum and program development.\n* Work collegially and collaboratively within the college community.\n* Participation in ongoing professional development.\n\n**TEACHING**\n\n* Ability to create a dynamic learning environment that values instructor/student interaction.\n* Ability to effectively engage with and facilitate authentic learning for students of diverse backgrounds, cultures, and experiences.\n* Ability to adapt teaching pedagogy to the knowledge of each individual and class.\n* Ability to self-reflect and respond to an evidence-based assessment of student learning.\n* Demonstrated experience and commitment to integrating new technologies into the learning process, including but not limited to interactive technologies for on campus and on-line courses.\n* Ability to communicate effectively orally and in writing.\n\n**Qualifications**\n------------------\n\n**MINIMUM QUALIFICATIONS:**\n\n* Any bachelor's degree and two years of professional experience, or any associate degree and six years of professional experience; **OR,**\n\n* Hold a valid credential to teach in the discipline; **OR,**\n\n* The equivalent **AND**,\n\n* Evidence of a sensitivity, understanding, and ability to manage the classroom environment AND effectively provide instruction to community college students of diverse academic, socioeconomic, cultural, disability, and ethnic backgrounds.\n\n**DESIRABLE QUALIFICATIONS:**\n\n* Prior work with High School Students and/or college students\n\n* Ability to teach \"Intro to TV & Media Production\" classes. **AND/OR**\n\n* Muliple camera directing experience with live special events. **AND/OR**\n\n* Ability to teach audio production classes.\n\n**Additional Information**\n--------------------------\n\n**PHYSICAL AND MENTAL DEMANDS**\n  \nThe physical and mental demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this class. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n**Physical Demands**\n\nWhile performing the duties of this job, the employee is regularly required to sit, stand, walk, and speak or hear in classrooms, offices, and campus spaces. Frequently uses hands and fingers for keyboarding, writing, and instructional technology. Occasionally required to reach, stoop, bend, or lift and carry instructional materials or equipment weighing up to 15–20 pounds.\n\n  \n\n**Mental Demands**\n\nWhile performing the duties of this class, the employee is required to sustained concentration, analytical reasoning, and effective written and oral communication. Must manage multiple priorities and deadlines, exercise independent judgment, maintain confidentiality of student and institutional records, and adapt to changing instructional or campus situations.\n\n  \n**WORK ENVIRONMENT**\n  \nWork is performed primarily in a higher education setting across classrooms, offices, and/or online learning platforms, with frequent computer use and periods of sitting and standing. Standard hours vary by instructional schedule, office hours, and department meetings, with occasional evening, weekend, or off-campus/travel commitments for events, fieldwork, or conferences. The role requires independent organization, attention to detail, and meeting recurring academic deadlines throughout the term.  \n  \n  \n  \n  \n\n**REQUIRED APPLICATION MATERIALS**\n\n* A Long Beach Community College District application.\n* A current resume.\n* **ALL graduate and undergraduate transcripts**, showing school name, all college coursework, degree title and conferral date. This includes transcripts for any and all for the following degrees, BA/BS, MA/MS and above (Ed.D, Ph,D, etc.) and ",
+      "salary": "$79.97–$102.16/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "PART TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "valid_through": "2027-01-29",
+      "listing_verification": {
+        "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+        "checked_on": "2026-12-11",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-09"
+      },
+      "distance_miles": 57.5,
+      "employment_category": "part_time",
+      "compensation": {
+        "nominal": "$79.97–$102.16/hr",
+        "period": "hourly",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "hourly_min": 79.97,
+        "hourly_max": 102.16
+      }
+    }
+  ]
 }
