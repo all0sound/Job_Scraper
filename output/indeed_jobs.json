@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12 06:36 UTC",
+  "scraped_at": "2026-12-13 05:15 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
@@ -23,7 +23,7 @@
       "valid_through": "2027-01-29",
       "listing_verification": {
         "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "status": "verified",
         "posting_date_or_recency": "2026-12-09"
       },
@@ -58,7 +58,7 @@
       "ats": "Indeed",
       "listing_verification": {
         "listing_url": "https://lafilm.exacthire.com/job/213227?source=335",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "status": "verified",
         "posting_date_or_recency": "2026-12-02"
       },
