@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-13 05:13 UTC",
+  "scraped_at": "2026-12-14 04:24 UTC",
   "total": 8,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "title": "Technical Audio Artist - UFC",
@@ -16,7 +16,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
         "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
         "date_source": "board",
@@ -56,7 +56,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -92,7 +92,7 @@
       "direct_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
         "posting_date_or_recency": "2026-12-09T09:37:49-05:00",
         "date_source": "employer",
@@ -129,7 +129,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439-audio-director",
         "posting_date_or_recency": "2026-12-08T04:04:12.055Z",
         "date_source": "employer",
@@ -168,7 +168,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
         "posting_date_or_recency": "2026-12-05T07:49:56.707Z",
         "date_source": "employer",
@@ -196,7 +196,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
         "posting_date_or_recency": "2026-12-02T11:05:11.052Z",
         "date_source": "employer",
@@ -241,7 +241,7 @@
       "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
         "posting_date_or_recency": "2026-11-26",
         "date_source": "employer",
@@ -277,7 +277,7 @@
       "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-14",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -304,42 +304,5 @@
       }
     }
   ],
-  "new_jobs": [
-    {
-      "title": "Lead Audio Designer",
-      "company": "Companion Group Ltd",
-      "url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
-      "ats": "ASGC",
-      "job_type": "FULL TIME",
-      "location": "Remote; Remote , BE, DE",
-      "board_activated_on": "2026-11-26",
-      "date_posted": "2026-11-26",
-      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a fully remote studio with colleagues across the globe, we value and emphasise clear, continuous, and transparent communication as highly as technical skills. As a Lead Audio Designer, you'll define how multiplayer games sound and how they communicate with players. You will lead audio work and collaborate closely with engineers, designers and artists to create soundscapes that are immersive, informative and clear, even in the busiest multiplayer moments. Set and own the audio direction from pre-production through live service Design and implement audio for combat, abilities, characters, environments and UI Collaborate with engineers on audio systems, middleware integration, voice management and performance budgets Lead and mentor audio designers and manage external partners for music, VO and Foley Ensure audio clarity and readability in high-density multiplayer scenarios Plan audio for live content, events and updates Excellent communication, leadership and collaboration skills Strong problem-solving skills and attention to detail 7+ years of experience in game audio, including senior or lead roles Expert proficiency with Wwise or FMOD Experience implementing audio in Unreal Engine or a comparable engine Experience managing mix, prioritisation and voice limits in multiplayer games A reel demonstrating both sound design and implementation What makes you stand out Experience with UE's MetaSounds and Audio Mixer VO direction, including localised voice-over Scripting experience (e.g. Blueprints, Python, Lua) Experience with spatial audio German language skills",
-      "is_remote": true,
-      "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-13",
-        "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
-        "posting_date_or_recency": "2026-11-26",
-        "date_source": "employer",
-        "employment_source": "listing"
-      },
-      "sources": [
-        "ASGC"
-      ],
-      "duplicate_urls": [
-        "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new"
-      ],
-      "work_arrangement": "Remote in-state eligible",
-      "employment_category": "full_time",
-      "compensation": {
-        "nominal": "",
-        "period": "",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board"
-      },
-      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
-    }
-  ]
+  "new_jobs": []
 }
