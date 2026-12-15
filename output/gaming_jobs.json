@@ -1,8 +1,47 @@
 {
-  "scraped_at": "2026-12-14 04:24 UTC",
-  "total": 8,
-  "new_count": 0,
+  "scraped_at": "2026-12-15 10:48 UTC",
+  "total": 9,
+  "new_count": 1,
   "jobs": [
+    {
+      "title": "Senior Sound Designer",
+      "company": "11 bit studios",
+      "url": "https://11bitstudios.recruitee.com/o/senior-sound-designer/c/new",
+      "ats": "ASGC",
+      "job_type": "FULL TIME",
+      "location": "Warszawa, 14, PL",
+      "board_activated_on": "2026-12-14",
+      "date_posted": "2026-12-14",
+      "description": "We are looking for a Senior Sound Designer who will make all the bzzz, drrrr, grrrr, and other sounds that we actually don’t know how to put into words. You’ll work closely with the rest of the Audio Team to figure out how our games should sound and feel – from early experiments to final implementation in the engine. If you get excited about testing unconventional ideas and seeing your work directly shape the projects, you’ll feel right at home here. This position requires working in a hybrid model in our Warsaw office. What will you be doing on a day-to-day basis? Designing and producing sound effects and audio assets utilizing sound libraries, audio synthesis, location & foley recording. Creating audio systems, optimizing performance, and integrating audio assets into the game using Wwise and UE5. Cooperating with design and other art departments with the goal to create an immersive audio experience for existing gameplay mechanics and narrative parts. What will help you succeed in this role? At least 4 years of professional experience as a Sound Designer in the game development industry. At least two shipped game titles with significant project contribution. Very good knowledge of Audiokinetic Wwise. Very good knowledge of Unreal Engine 5. Very good knowledge of Reaper, iZotope RX, and Waves plugins. Excellent communication skills. Strong sense of ownership and a proactive approach to work. Nice to have Polish language skills sufficient for effective communication within the team. Experience in designing UI sounds and ambiences. Experience in field recording. What we offer? Health and Wellness psychological support/care private medical package Multisport Development team training budget in-office library Our office near Metro Stadion Narodowy and Dworzec Wschodni stations dog-friendly in-house gym no dress code car and bike parking chill zone video, board and arcade games Working conditions flexible working hours hybrid work (3 days from office, 2 days from home + additional pool of remote days per year) 20 or 26 days of fully-paid holiday leave international working environment Fair compensation attractive bonus system – annual bonus, motivation programme transparent salary brackets Events and more attendance in game dev events relocation budget for candidates from abroad referral program annual company events merch/swag",
+      "is_remote": false,
+      "direct_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer/c/new",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-15",
+        "listing_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer",
+        "posting_date_or_recency": "2026-12-14",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "ASGC",
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "duplicate_urls": [
+        "https://11bitstudios.recruitee.com/o/senior-sound-designer"
+      ],
+      "salary_currency": "USD",
+      "work_arrangement": "On-site",
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
     {
       "title": "Technical Audio Artist - UFC",
       "company": "Electronic Arts",
@@ -16,7 +55,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
         "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
         "date_source": "board",
@@ -56,7 +95,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -92,7 +131,7 @@
       "direct_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
         "posting_date_or_recency": "2026-12-09T09:37:49-05:00",
         "date_source": "employer",
@@ -129,7 +168,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439-audio-director",
         "posting_date_or_recency": "2026-12-08T04:04:12.055Z",
         "date_source": "employer",
@@ -168,7 +207,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
         "posting_date_or_recency": "2026-12-05T07:49:56.707Z",
         "date_source": "employer",
@@ -196,7 +235,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
         "posting_date_or_recency": "2026-12-02T11:05:11.052Z",
         "date_source": "employer",
@@ -241,7 +280,7 @@
       "direct_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://companiongroupltd.recruitee.com/o/lead-audio-designer/c/new",
         "posting_date_or_recency": "2026-11-26",
         "date_source": "employer",
@@ -277,7 +316,7 @@
       "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -304,5 +343,45 @@
       }
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "title": "Senior Sound Designer",
+      "company": "11 bit studios",
+      "url": "https://11bitstudios.recruitee.com/o/senior-sound-designer/c/new",
+      "ats": "ASGC",
+      "job_type": "FULL TIME",
+      "location": "Warszawa, 14, PL",
+      "board_activated_on": "2026-12-14",
+      "date_posted": "2026-12-14",
+      "description": "We are looking for a Senior Sound Designer who will make all the bzzz, drrrr, grrrr, and other sounds that we actually don’t know how to put into words. You’ll work closely with the rest of the Audio Team to figure out how our games should sound and feel – from early experiments to final implementation in the engine. If you get excited about testing unconventional ideas and seeing your work directly shape the projects, you’ll feel right at home here. This position requires working in a hybrid model in our Warsaw office. What will you be doing on a day-to-day basis? Designing and producing sound effects and audio assets utilizing sound libraries, audio synthesis, location & foley recording. Creating audio systems, optimizing performance, and integrating audio assets into the game using Wwise and UE5. Cooperating with design and other art departments with the goal to create an immersive audio experience for existing gameplay mechanics and narrative parts. What will help you succeed in this role? At least 4 years of professional experience as a Sound Designer in the game development industry. At least two shipped game titles with significant project contribution. Very good knowledge of Audiokinetic Wwise. Very good knowledge of Unreal Engine 5. Very good knowledge of Reaper, iZotope RX, and Waves plugins. Excellent communication skills. Strong sense of ownership and a proactive approach to work. Nice to have Polish language skills sufficient for effective communication within the team. Experience in designing UI sounds and ambiences. Experience in field recording. What we offer? Health and Wellness psychological support/care private medical package Multisport Development team training budget in-office library Our office near Metro Stadion Narodowy and Dworzec Wschodni stations dog-friendly in-house gym no dress code car and bike parking chill zone video, board and arcade games Working conditions flexible working hours hybrid work (3 days from office, 2 days from home + additional pool of remote days per year) 20 or 26 days of fully-paid holiday leave international working environment Fair compensation attractive bonus system – annual bonus, motivation programme transparent salary brackets Events and more attendance in game dev events relocation budget for candidates from abroad referral program annual company events merch/swag",
+      "is_remote": false,
+      "direct_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer/c/new",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-15",
+        "listing_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer",
+        "posting_date_or_recency": "2026-12-14",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "ASGC",
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "duplicate_urls": [
+        "https://11bitstudios.recruitee.com/o/senior-sound-designer"
+      ],
+      "salary_currency": "USD",
+      "work_arrangement": "On-site",
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    }
+  ]
 }
