@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-18 18:07 UTC",
-  "total": 9,
+  "scraped_at": "2026-12-19 17:37 UTC",
+  "total": 11,
   "new_count": 2,
   "jobs": [
     {
@@ -16,7 +16,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Artiste-Sonore---Apex-Legends-Audio-Artist-II---Apex-Legends/216971",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
         "posting_date_or_recency": "2026-12-10T06:24:00+00:00",
         "date_source": "board",
@@ -57,7 +57,7 @@
       "direct_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer/c/new",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://11bitstudios.recruitee.com/o/senior-sound-designer",
         "posting_date_or_recency": "2026-12-14",
         "date_source": "employer",
@@ -95,7 +95,7 @@
       "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist---UFC/216964",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Audio-Artist-UFC/216964",
         "posting_date_or_recency": "2026-12-09T06:26:00+00:00",
         "date_source": "board",
@@ -135,7 +135,7 @@
       "direct_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://job-boards.greenhouse.io/highdive/jobs/5300405007",
         "posting_date_or_recency": "2026-12-09T09:37:49-05:00",
         "date_source": "employer",
@@ -172,7 +172,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000165903439-audio-director",
         "posting_date_or_recency": "2026-12-08T04:04:12.055Z",
         "date_source": "employer",
@@ -211,7 +211,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.smartrecruiters.com/Playtech/744000165377199",
         "posting_date_or_recency": "2026-12-05T07:49:56.707Z",
         "date_source": "employer",
@@ -239,7 +239,7 @@
       "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000164770745-audio-qa-lead-",
         "posting_date_or_recency": "2026-12-17T11:22:42.741Z",
         "date_source": "employer",
@@ -278,14 +278,14 @@
       "job_type": "Full-time",
       "location": "Warsaw, Masovian Voivodeship, Poland",
       "board_activated_on": "2026-11-09",
-      "date_posted": "2026-12-18T14:58:36.750Z",
-      "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for a Senior Tech QA Analyst - Audio to take ownership of quality, stability and performance across our shared audio technologies. Working closely with Audio Code, Sound Design, Music and QA teams, you will be responsible for validating complex audio systems, investigating difficult technical problems and building effective testing solutions. You will work across C++, Unreal Engine and Wwise, using debugging and profiling tools to understand not only when something fails, but why. As a Senior, you will own complex technical quality topics end-to-end, make risk-based recommendations, develop testing and automation solutions, improve pipelines and practices, and help other QA team members grow their technical capabilities. Responsibilities Oversee the stability, performance, and quality of shared audio systems throughout the entire development lifecycle. Create comprehensive test strategies and coverage plans to identify technical risks early and define effective validation approaches. Conduct deep-dive investigations and root-cause analysis on complex audio issues using C++, Unreal Engine, and Wwise. Monitor and validate audio system performance metrics, including CPU usage, memory, streaming, and runtime behavior. Design and maintain automated testing solutions, functional test environments, and debugging tools to increase investigation efficiency. Work closely with Audio Code and Design teams to evaluate technical solutions and provide data-driven quality recommendations. Drive improvements to testing pipelines, workflows, and QA practices by researching and integrating new testing technologies. Manage technical QA efforts across in-house and external teams to ensure consistent coverage for complex audio features. Elevate team capabilities through clear technical documentation, knowledge sharing, workshops, and mentoring. 5+ years of professional experience in technical QA, software testing, or game development with a focus on complex technical systems. Proven track record of owning quality, stability, and performance for technical features throughout the development cycle. Strong practical knowledge of Unreal Engine and C++, with the ability to read, investigate, and debug production code. Proficiency with audio middleware like Wwise, including technical debugging and performance profiling. Expertise in using diagnostic and profiling tools such as Unreal Insights, PIX, or Razor to analyze performance data, logs, and traces. Experience designing and implementing automated or programmatic testing solutions, pipelines, and internal tools. Demonstrated ability to perform root-cause analysis across complex systems to identify and resolve technical issues. Skill in designing comprehensive test strategies and coverage plans for technically complex features. Ability to assess technical quality risks and data-driven insights to make actionable recommendations. Nice to have Professional experience in game audio technology, technical audio, or Audio QA with a shipped PC or console title. Hands-on programming experience, including implementing fixes, tooling, or production features. Expertise in creating test frameworks, internal QA tools, and custom testing infrastructure. Experience with automated testing integrated into CI or development pipelines. Strong understanding of audio programming concepts (DSP, mixing, streaming, voice management) and engine-level performance optimization. Advanced Wwise skills, including integration, optimization, and complex profiling. Experience creating debug levels, instrumentation, or visualization tools for complex systems. Working mode Office-First: working primarily from the Warsaw studio in a full time or hybrid mode. Relocation Support Relocation package – flight ticket, company apartment for your first month, relocating your pet, shipping your belongings — it’s all covered. Relocation assistance — processing your legalization operations for you, assistance with finding residence, tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation to choose from, which are also accessible for your partner and relatives. Life insurance — comprehensive pension and insurance plans to protect you and your loved ones. Annual screenings for cancer prevention covered by the company. Psychological and psychiatrist care — free mental health support and various well-being initiatives. Sports card — gain access to a wide number of sporting and fitness facilities across the city. Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majority paid by the company. Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. There’s always something to learn! REDs have access to the cafeteria platform through which they can receive subscription benefits, additional medical packages or vouchers and codes to shops, cinemas, and public transport reimbursement. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Healthy selections — ​​canteens. Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog. A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. Estimated pay range for this position: 14 200 - 24 400 PLN gross monthly. Final offers are dependent on job-related factors like experience and qualifications. Contract type in Poland: Employment contract (umowa o pracę) If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. #LI_Hybrid ",
+      "date_posted": "2026-12-19T02:41:00.803Z",
+      "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for a Senior Tech QA Analyst - Audio to take ownership of quality, stability and performance across our shared audio technologies. Working closely with Audio Code, Sound Design, Music and QA teams, you will be responsible for validating complex audio systems, investigating difficult technical problems and building effective testing solutions. You will work across C++, Unreal Engine and Wwise, using debugging and profiling tools to understand not only when something fails, but why. As a Senior, you will own complex technical quality topics end-to-end, make risk-based recommendations, develop testing and automation solutions, improve pipelines and practices, and help other QA team members grow their technical capabilities. Responsibilities Oversee the stability, performance, and quality of shared audio systems throughout the entire development lifecycle. Create comprehensive test strategies and coverage plans to identify technical risks early and define effective validation approaches. Conduct deep-dive investigations and root-cause analysis on complex audio issues using C++, Unreal Engine, and Wwise. Monitor and validate audio system performance metrics, including CPU usage, memory, streaming, and runtime behavior. Design and maintain automated testing solutions, functional test environments, and debugging tools to increase investigation efficiency. Work closely with Audio Code and Design teams to evaluate technical solutions and provide data-driven quality recommendations. Drive improvements to testing pipelines, workflows, and QA practices by researching and integrating new testing technologies. Manage technical QA efforts across in-house and external teams to ensure consistent coverage for complex audio features. Elevate team capabilities through clear technical documentation, knowledge sharing, workshops, and mentoring. 5+ years of professional experience in technical QA, software testing, or game development with a focus on complex technical systems. Proven track record of owning quality, stability, and performance for technical features throughout the development cycle. Strong practical knowledge of Unreal Engine and C++, with the ability to read, investigate, and debug production code. Proficiency with audio middleware like Wwise, including technical debugging and performance profiling. Expertise in using diagnostic and profiling tools such as Unreal Insights, PIX, or Razor to analyze performance data, logs, and traces. Experience designing and implementing automated or programmatic testing solutions, pipelines, and internal tools. Demonstrated ability to perform root-cause analysis across complex systems to identify and resolve technical issues. Skill in designing comprehensive test strategies and coverage plans for technically complex features. Ability to assess technical quality risks and data-driven insights to make actionable recommendations. Nice to have Professional experience in game audio technology, technical audio, or Audio QA with a shipped PC or console title. Hands-on programming experience, including implementing fixes, tooling, or production features. Expertise in creating test frameworks, internal QA tools, and custom testing infrastructure. Experience with automated testing integrated into CI or development pipelines. Strong understanding of audio programming concepts (DSP, mixing, streaming, voice management) and engine-level performance optimization. Advanced Wwise skills, including integration, optimization, and complex profiling. Experience creating debug levels, instrumentation, or visualization tools for complex systems. Working mode Office-first: In-office in a hybrid or full-time capacity in Warsaw, Poland. Relocation is required. Relocation Support Relocation package – flight ticket, company apartment for your first month, relocating your pet, shipping your belongings — it’s all covered. Relocation assistance — processing your legalization operations for you, assistance with finding residence, tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation (in Poland) or an annual budget for medical expenses (for those outside Poland). Paid leave — from 20 to 26 days of holiday per year, plus paid sick leave. Psychological and psychiatric care — free mental health support, well-being webinars, and various well-being initiatives. Menstrual leave — one extra day off each month when experiencing period pain. Sports & fitness — a sports card giving access to sporting and fitness facilities (in Poland) or gym membership reimbursement (outside Poland). Annual cancer prevention screenings covered by the company (accessible in our offices in Poland). Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. Cafeteria platform — access to vouchers and codes to shops and cinemas, public transport reimbursement, and for Poland-based employees, subscription benefits and additional medical packages. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog . A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majoritively paid by the company. Estimated pay range for this position: 14 200 - 24 400 PLN gross monthly. Final offers are dependent on job-related factors like experience and qualifications. Type of contract: Employment Contract (\"Umowa o pracę\") for employees working from Poland If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. #LI_Hybrid ",
       "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443-senior-tech-qa-analyst-audio",
-        "posting_date_or_recency": "2026-12-18T14:58:36.750Z",
+        "posting_date_or_recency": "2026-12-19T02:41:00.803Z",
         "date_source": "employer",
         "employment_source": "listing"
       },
@@ -298,10 +298,12 @@
       "salary_currency": "USD",
       "duplicate_urls": [
         "https://gamejobs.co/Senior-Tech-QA-Analyst-Audio-at-CD-Projekt-1490",
+        "https://gamejobs.co/Senior-Tech-QA-Analyst-Audio-at-CD-Projekt-3066",
         "https://gamejobs.co/Senior-Tech-QA-Analyst-Audio-at-CD-Projekt-5822",
         "https://hitmarker.net/jobs/cd-projekt-red-senior-tech-qa-analyst-audio-5542727",
         "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443-senior-tech-qa-analyst-audio",
-        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167906154-senior-tech-qa-analyst-audio"
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167906154-senior-tech-qa-analyst-audio",
+        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167992499-senior-tech-qa-analyst-audio"
       ],
       "employment_category": "full_time",
       "compensation": {
@@ -311,6 +313,43 @@
         "source": "reputable_secondary_board",
         "source_label": "Reputable secondary board",
         "comparison_note": "Published in PLN; no USD conversion assumed"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Lead Audio Designer",
+      "url": "https://hitmarker.net/jobs/ubisoft-lead-audio-designer-5876945",
+      "company": "Ubisoft",
+      "description": "Vantage Studios is a Ubisoft company founded in 2025, bringing together three of the most iconic franchises in the video game industry: Assassin's Creed™, Far Cry®, and Rainbow Six®. Its talented developers, creators, and professionals work across studios in Barcelona, Montréal, Québec City, Saguenay, Sherbrooke, and Sofia, as well as offices in Paris, united by a single ambition: to grow these iconic franchises and craft experiences that players will remember for generations. As a Lead Audio Designer at Ubisoft Montréal, you will plan, assign, and supervise audio production work. You’ll support collaboration, help your team grow, and resolve issues that could affect production goals. What you’ll do Define the project’s sound design with the core team during the design phase, taking the game’s story, gameplay, vision, and technical and artistic constraints into account Assess how project targets and changes affect workload, resources, scope, and deliverables , and implement solutions to production issues Plan, assign, and coordinate audio production activities and resources across all project phases, ensuring access to the support, hardware, documentation, and tools the team needs Review technical choices with team members to ensure they are sound and based on facts, and approve or arrange approval of their work at each project phase Track planned and completed deliverables , keep the team informed of progress, and address gaps Support team morale and conflict resolution by identifying the causes of issues and maintaining an environment that supports development, creativity, and delivery Guide team development through coaching, training, and other development activities, and conduct ongoing and annual performance reviews to address performance gaps Improve work methods and processes to meet project needs, and support collaboration and knowledge sharing within the team and across projects Share project updates with the team and relay relevant team information to your immediate supervisor Select team members with recruitment and your immediate supervisor by reviewing CVs, interviewing applicants, and assessing internal and external applicants, and carry out other related tasks as needed What you bring to the team Understanding of sound design and the technical and artistic constraints of game development Ability to plan workloads, resources, and deliverables as project needs change Skills in team coordination, coaching, and performance management Ability to support collaboration, team development, and conflict resolution Communication and problem-solving skills to support production progress and knowledge sharing What to send our way Your CV highlighting relevant skills and experiences A portfolio or project links showcasing your audio design work ",
+      "ats": "Hitmarker",
+      "direct_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer",
+      "job_type": "Full-time",
+      "date_posted": "2026-12-18T18:59:24.345Z",
+      "location": "Montreal, QC, Canada",
+      "salary": "",
+      "salary_currency": "USD",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-19",
+        "listing_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer",
+        "posting_date_or_recency": "2026-12-18T18:59:24.345Z",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "duplicate_urls": [
+        "https://gamejobs.co/Lead-Audio-Designer-at-Ubisoft-7126",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
       },
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
@@ -328,7 +367,7 @@
       "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -353,90 +392,123 @@
         "hourly_min": 30.0,
         "hourly_max": 30.0
       }
-    }
-  ],
-  "new_jobs": [
-    {
-      "title": "Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends",
-      "company": "Electronic Arts (EA)",
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Artiste-Sonore---Apex-Legends-Audio-Artist-II---Apex-Legends/216971",
-      "ats": "ASGC",
-      "job_type": "Full-Time",
-      "location": "Vancouver, British Columbia, Canada",
-      "board_activated_on": "2026-12-15",
-      "date_posted": "2026-12-10T06:24:00+00:00",
-      "description": "Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends - 216971 - Electronic Arts Skip to content Electronic Arts Open Roles About EA EA Careers EA News Login English - US Chinese English - US Finnish Français Italian Korean Malay Polish Romanian Spanish Swedish Artiste Sonore - Apex Legends / Audio Artist II - Apex Legends Home ... Open Roles Role Detail General Information Locations : Vancouver, British Columbia, Canada Location: Montreal State: Quebec Country: Canada Role ID 216971 Worker Type Temporary Employee Studio/Department EA Studios - EA Create Work Model Hybrid Description & Requirements Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and ideas matter. A team where everyone makes play happen. « Pour visualiser la description de poste en français, veuillez sélectionner le français dans le menu déroulant au haut de la page.» Role Overview EA Create is a collective of content production teams partnering with EA Studios game teams to provide outstanding visuals, audio and technology. Our teams consist of artists, engineers, technicians, designers and development directors. Worldwide, we combine our teams to form a global group of extraordinary individuals fueled by imagination and a unified passion for creating amazing visuals, sound and experiences. We are a diverse team, unified through collaboration, culture and craft. Create Audio is looking for an enthusiastic VO designer who will embrace our inclusive culture and share their hard-earned expertise to contribute to an incredible experience for our players. Our new team member will be passionate about the Apex universe and contributing in all areas of audio design and implementation, with a talent for creating immersive worlds and competitive gaming feedback. If this sounds like you, we look forward to seeing your resume and demo reel! Responsibilities Work with the Audio Director and the VO/Speech team to ensure that the final delivery matches the aesthetic of the game. Follow a schedule and submit work within required deadlines in partnership with production. Partner with the VO/Speech team to track recordings, review scripts, and contribute to speech editing, naming, and file organisation. Contribute to the editing and implementation of efforts, dialogue, and subtitles. Edit and implement audio assets directly in our audio tools and game engine (Miles and Source). Troubleshoot and help fix audio bugs. Requirements Two years or more of game audio or post-production experience. Speech/VO editing experience. Experience with perforce and game engines. Comfortable with modern audio equipment, and proficiency in at least one DAW (ProTools and Reaper preferred). Proficient in using game development tools, technology and pipelines (Wwise, FMOD, Perforce). Solid knowledge of PC hardware and software. Good technical thinker. Professional level of soft skills such as communication, prioritisation, proactivity Please provide a link for a demo reel in your application. We want to connect you with job opportunities that align with your interests, skills, and expertise. When you create an EA Careers Account and are logged into the portal, you can click “Get Recommendations” to view a curated list of job openings. These recommendations are enhanced by automated processing, including artificial intelligence, and take into account your skills and experience. However, all employment decisions are made by our hiring teams, not by automated systems. Pay Transparency - North America COMPENSATION AND BENEFITS The ranges listed below are what EA in good faith expects to pay applicants for this role in these locations at the time of this posting. If you reside in a different location, a recruiter will advise on the applicable range and benefits. Pay offered will be determined based on a number of relevant business and candidate factors (e.g. education, qualifications, certifications, experience, skills, geographic location, or business needs). PAY RANGES * British Columbia (depending on location e.g. Vancouver vs. Victoria) *$67,000 - $92,700 CAD Pay is just one part of the overall compensation at EA. In Canada, we offer a package of benefits including vacation (3 weeks per year to start), 10 days per year of sick time, and extended health/dental/vision coverage and basic life insurance. About Electronic Arts We’re proud to have an extensive portfolio of games and experiences, locations around the world, and opportunities across EA. We value adaptability, resilience, creativity, and curiosity. From leadership that brings out your potential, to creating space for learning and experimenting, we empower you to do great work and pursue opportunities for growth. We adopt a holistic approach to our benefits programs, emphasizing physical, emotional, financial, career, and community wellness to support a balanced life. Our packages are tailored to meet local needs and may include healthcare coverage, mental well-being support, retirement savings, paid time off, family leaves, complimentary games, and more. We nurture environments where our teams can always bring their best to what they do. Electronic Arts is an equal opportunity employer. All employment decisions are made without regard to race, color, national origin, ancestry, sex, gender, gender identity or expression, sexual orientation, age, genetic information, religion, disability, medical condition, pregnancy, marital status, family status, veteran status, or any other characteristic protected by law. We will also consider employment qualified applicants with criminal records in accordance with applicable law. EA also makes workplace accommodations for qualified individuals with disabilities as required by applicable law. Post To External careers site, Internal careers site LinkedInID 1449 Back to Role List Apply Share this role: LinkedIn X WhatsApp Email Facebook © 2026\n\n                                    Electronic Arts Inc. Copyright ©\n\n                                    2026 Candidate Privacy Notice Notice at Collection (California)",
-      "direct_url": "https://jobs.ea.com/en_US/careers/JobDetail/Artiste-Sonore---Apex-Legends-Audio-Artist-II---Apex-Legends/216971",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-18",
-        "listing_url": "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971",
-        "posting_date_or_recency": "2026-12-10T06:24:00+00:00",
-        "date_source": "board",
-        "employment_source": "board"
-      },
-      "sources": [
-        "ASGC",
-        "Hitmarker"
-      ],
-      "salary": "CAD $67,000 to $92,700 / year",
-      "salary_currency": "USD",
-      "duplicate_urls": [
-        "https://hitmarker.net/jobs/electronic-arts-audio-artist-ii-apex-legends-5805274",
-        "https://jobs.ea.com/en_US/careers/JobDetail/Audio-Artist-II/216971"
-      ],
-      "employment_category": "full_time",
-      "compensation": {
-        "nominal": "CAD $67,000 to $92,700 / year",
-        "currency": "CAD",
-        "period": "annual",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "comparison_note": "Published in CAD; no USD conversion assumed"
-      },
-      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     },
     {
-      "title": "Senior Tech QA Analyst - Audio",
-      "company": "CD PROJEKT RED",
-      "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443",
-      "ats": "ASGC",
+      "title": "Sound Designer",
+      "url": "https://hitmarker.net/jobs/ubisoft-sound-designer-5877709",
+      "company": "Ubisoft",
+      "description": "Vantage Studios is a Ubisoft company founded in 2025, bringing together three of the most iconic franchises in the video game industry: Assassin's Creed™, Far Cry®, and Rainbow Six®. Its talented developers, creators, and professionals work across studios in Barcelona, Montréal, Québec City, Saguenay, Sherbrooke, and Sofia, as well as offices in Paris, united by a single ambition: to grow these iconic franchises and craft experiences that players will remember for generations. As a Sound Designer at Ubisoft Montréal, you will create, adapt, and integrate audio in Unity to support the game’s creative direction and player immersion. Your work will span sound effects, music integration and mixing, and potentially voice integration. The role combines sound reuse, adaptation, and original creation. What you’ll do Explore the game’s design, animation, environments, three-dimensional objects, levels, artificial intelligence, and story to understand its audio needs Develop sound mechanics that support the game’s style and contribute to its sound design and artistic and technical production processes where appropriate Create sound effects , including gunshots and explosions, and adapt existing audio assets to achieve the game’s cartoon-like sound Integrate sounds into Unity , connect them to game events, and coordinate audio integration across programming, level design, animation, and other disciplines Integrate and mix provided music for use in the game, working with tracks that are already composed and pre-mixed Define a realistic audio scope based on tool capabilities and limitations, communicate requirements to programmers, follow up on tools and sound engine features, and discuss priorities with the information technology team supervisor when needed Identify audio production needs , prepare briefs for outsourced sound effects, Foley, ambience, and music when required, review studio deliverables, request corrections, and approve Foley recording sessions with the sound technician and Foley artist Contribute to voice integration and debugging where needed, advise the voice director on delivery in relation to the script, and approve or supervise music recording sessions when required Develop audio test plans with the quality assurance team, test and debug game audio, and help ensure the final quality of the product Plan audio production several months ahead, track progress, manage audio team staffing needs when required, and carry out related tasks What you bring to the team Versatility across voice, music, and sound effects design , rather than a focus on only one area Excellent knowledge of Unity Solid knowledge of audio accessibility , a major asset Sound artistic judgment and the ability to explain complex concepts clearly Excellent knowledge of Pro Tools , Sound Forge , and Musical Instrument Digital Interface (MIDI) Excellent musical knowledge as a musician, composer, or both Basic knowledge of studio audio equipment and sound effects libraries What to send our way Your CV highlighting relevant skills and experiences An audio portfolio or project links showcasing your sound design work ",
+      "ats": "Hitmarker",
+      "direct_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167966654-sound-designer",
       "job_type": "Full-time",
-      "location": "Warsaw, Masovian Voivodeship, Poland",
-      "board_activated_on": "2026-11-09",
-      "date_posted": "2026-12-18T14:58:36.750Z",
-      "description": "To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! CD PROJEKT RED is looking for a Senior Tech QA Analyst - Audio to take ownership of quality, stability and performance across our shared audio technologies. Working closely with Audio Code, Sound Design, Music and QA teams, you will be responsible for validating complex audio systems, investigating difficult technical problems and building effective testing solutions. You will work across C++, Unreal Engine and Wwise, using debugging and profiling tools to understand not only when something fails, but why. As a Senior, you will own complex technical quality topics end-to-end, make risk-based recommendations, develop testing and automation solutions, improve pipelines and practices, and help other QA team members grow their technical capabilities. Responsibilities Oversee the stability, performance, and quality of shared audio systems throughout the entire development lifecycle. Create comprehensive test strategies and coverage plans to identify technical risks early and define effective validation approaches. Conduct deep-dive investigations and root-cause analysis on complex audio issues using C++, Unreal Engine, and Wwise. Monitor and validate audio system performance metrics, including CPU usage, memory, streaming, and runtime behavior. Design and maintain automated testing solutions, functional test environments, and debugging tools to increase investigation efficiency. Work closely with Audio Code and Design teams to evaluate technical solutions and provide data-driven quality recommendations. Drive improvements to testing pipelines, workflows, and QA practices by researching and integrating new testing technologies. Manage technical QA efforts across in-house and external teams to ensure consistent coverage for complex audio features. Elevate team capabilities through clear technical documentation, knowledge sharing, workshops, and mentoring. 5+ years of professional experience in technical QA, software testing, or game development with a focus on complex technical systems. Proven track record of owning quality, stability, and performance for technical features throughout the development cycle. Strong practical knowledge of Unreal Engine and C++, with the ability to read, investigate, and debug production code. Proficiency with audio middleware like Wwise, including technical debugging and performance profiling. Expertise in using diagnostic and profiling tools such as Unreal Insights, PIX, or Razor to analyze performance data, logs, and traces. Experience designing and implementing automated or programmatic testing solutions, pipelines, and internal tools. Demonstrated ability to perform root-cause analysis across complex systems to identify and resolve technical issues. Skill in designing comprehensive test strategies and coverage plans for technically complex features. Ability to assess technical quality risks and data-driven insights to make actionable recommendations. Nice to have Professional experience in game audio technology, technical audio, or Audio QA with a shipped PC or console title. Hands-on programming experience, including implementing fixes, tooling, or production features. Expertise in creating test frameworks, internal QA tools, and custom testing infrastructure. Experience with automated testing integrated into CI or development pipelines. Strong understanding of audio programming concepts (DSP, mixing, streaming, voice management) and engine-level performance optimization. Advanced Wwise skills, including integration, optimization, and complex profiling. Experience creating debug levels, instrumentation, or visualization tools for complex systems. Working mode Office-First: working primarily from the Warsaw studio in a full time or hybrid mode. Relocation Support Relocation package – flight ticket, company apartment for your first month, relocating your pet, shipping your belongings — it’s all covered. Relocation assistance — processing your legalization operations for you, assistance with finding residence, tax settlements — all you need to feel right at home is taken care of. Polish lessons for foreign employees — and for your spouse or partner, too. Health & Well-Being Private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation to choose from, which are also accessible for your partner and relatives. Life insurance — comprehensive pension and insurance plans to protect you and your loved ones. Annual screenings for cancer prevention covered by the company. Psychological and psychiatrist care — free mental health support and various well-being initiatives. Sports card — gain access to a wide number of sporting and fitness facilities across the city. Menstrual leave — employees who menstruate can take one extra day off when experiencing period pain. RED Parents Network — support for working parents, including childcare benefits, and family-friendly events. RED Summer Camp for Kids — a fun summer program for children aged 5–12, majority paid by the company. Perks & Professional Growth A welcome pack filled with goodies — to help you feel right at home once you join the team. Trainings, lectures, and courses — workshops and trainings for each employee, knowledge-sharing initiatives, online tutorials, and e-learning classes are all available. There’s always something to learn! REDs have access to the cafeteria platform through which they can receive subscription benefits, additional medical packages or vouchers and codes to shops, cinemas, and public transport reimbursement. Gifts for newborn rebels and regular chances to nab some cool swag! Social Activities & Life in the Office Dog-friendly office — dog owner? Bring your pooch with you and look after them while working! There’s always a furry friend or two to meet at the studio. Social events — we host regular gatherings at the studio where we can all unwind, play games, and just have some fun together. Healthy selections — ​​canteens. Truly international working environment — a chance to meet and work with a diverse selection of people from all around the world. Sustainability is an ongoing commitment for us, and our campus has  electric car charging points, green zones, and much more. Read all about it on our Beyond the Game Blog. A designated space for your bicycle, as well as bicycle repair equipment and showers available whenever you need them. An onsite, well-equipped gym with a climbing wall, daily Gym Assistant support, and yoga and boxing classes. No dress-code — we like to keep it casual. Estimated pay range for this position: 14 200 - 24 400 PLN gross monthly. Final offers are dependent on job-related factors like experience and qualifications. Contract type in Poland: Employment contract (umowa o pracę) If you've observed any irregularities (i.e. legal or ethical violations) in our recruitment process, please click here to report them anonymously. #LI_Hybrid ",
-      "direct_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443",
+      "date_posted": "2026-12-18T20:11:47.022Z",
+      "location": "Montreal, QC, Canada",
+      "salary": "",
+      "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-18",
-        "listing_url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443-senior-tech-qa-analyst-audio",
-        "posting_date_or_recency": "2026-12-18T14:58:36.750Z",
+        "checked_on": "2026-12-19",
+        "listing_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167957122-sound-designer",
+        "posting_date_or_recency": "2026-12-18T20:11:47.022Z",
         "date_source": "employer",
         "employment_source": "listing"
       },
       "sources": [
-        "ASGC",
         "GameJobs.co",
         "Hitmarker"
       ],
-      "salary": "PLN zł17,800 to zł27,800 / month",
-      "salary_currency": "USD",
       "duplicate_urls": [
-        "https://gamejobs.co/Senior-Tech-QA-Analyst-Audio-at-CD-Projekt-1490",
-        "https://gamejobs.co/Senior-Tech-QA-Analyst-Audio-at-CD-Projekt-5822",
-        "https://hitmarker.net/jobs/cd-projekt-red-senior-tech-qa-analyst-audio-5542727",
-        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000160673443-senior-tech-qa-analyst-audio",
-        "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167906154-senior-tech-qa-analyst-audio"
+        "https://gamejobs.co/Sound-Designer-at-Ubisoft-4708",
+        "https://gamejobs.co/Sound-Designer-at-Ubisoft-8670",
+        "https://hitmarker.net/jobs/ubisoft-sound-designer-5877626",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167957122-sound-designer",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167966654-sound-designer"
       ],
       "employment_category": "full_time",
       "compensation": {
-        "nominal": "PLN zł17,800 to zł27,800 / month",
-        "currency": "PLN",
-        "period": "monthly",
+        "nominal": "",
+        "period": "",
         "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "comparison_note": "Published in PLN; no USD conversion assumed"
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    }
+  ],
+  "new_jobs": [
+    {
+      "title": "Lead Audio Designer",
+      "url": "https://hitmarker.net/jobs/ubisoft-lead-audio-designer-5876945",
+      "company": "Ubisoft",
+      "description": "Vantage Studios is a Ubisoft company founded in 2025, bringing together three of the most iconic franchises in the video game industry: Assassin's Creed™, Far Cry®, and Rainbow Six®. Its talented developers, creators, and professionals work across studios in Barcelona, Montréal, Québec City, Saguenay, Sherbrooke, and Sofia, as well as offices in Paris, united by a single ambition: to grow these iconic franchises and craft experiences that players will remember for generations. As a Lead Audio Designer at Ubisoft Montréal, you will plan, assign, and supervise audio production work. You’ll support collaboration, help your team grow, and resolve issues that could affect production goals. What you’ll do Define the project’s sound design with the core team during the design phase, taking the game’s story, gameplay, vision, and technical and artistic constraints into account Assess how project targets and changes affect workload, resources, scope, and deliverables , and implement solutions to production issues Plan, assign, and coordinate audio production activities and resources across all project phases, ensuring access to the support, hardware, documentation, and tools the team needs Review technical choices with team members to ensure they are sound and based on facts, and approve or arrange approval of their work at each project phase Track planned and completed deliverables , keep the team informed of progress, and address gaps Support team morale and conflict resolution by identifying the causes of issues and maintaining an environment that supports development, creativity, and delivery Guide team development through coaching, training, and other development activities, and conduct ongoing and annual performance reviews to address performance gaps Improve work methods and processes to meet project needs, and support collaboration and knowledge sharing within the team and across projects Share project updates with the team and relay relevant team information to your immediate supervisor Select team members with recruitment and your immediate supervisor by reviewing CVs, interviewing applicants, and assessing internal and external applicants, and carry out other related tasks as needed What you bring to the team Understanding of sound design and the technical and artistic constraints of game development Ability to plan workloads, resources, and deliverables as project needs change Skills in team coordination, coaching, and performance management Ability to support collaboration, team development, and conflict resolution Communication and problem-solving skills to support production progress and knowledge sharing What to send our way Your CV highlighting relevant skills and experiences A portfolio or project links showcasing your audio design work ",
+      "ats": "Hitmarker",
+      "direct_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer",
+      "job_type": "Full-time",
+      "date_posted": "2026-12-18T18:59:24.345Z",
+      "location": "Montreal, QC, Canada",
+      "salary": "",
+      "salary_currency": "USD",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-19",
+        "listing_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer",
+        "posting_date_or_recency": "2026-12-18T18:59:24.345Z",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "duplicate_urls": [
+        "https://gamejobs.co/Lead-Audio-Designer-at-Ubisoft-7126",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167950136-lead-audio-designer"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
+      },
+      "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
+    },
+    {
+      "title": "Sound Designer",
+      "url": "https://hitmarker.net/jobs/ubisoft-sound-designer-5877709",
+      "company": "Ubisoft",
+      "description": "Vantage Studios is a Ubisoft company founded in 2025, bringing together three of the most iconic franchises in the video game industry: Assassin's Creed™, Far Cry®, and Rainbow Six®. Its talented developers, creators, and professionals work across studios in Barcelona, Montréal, Québec City, Saguenay, Sherbrooke, and Sofia, as well as offices in Paris, united by a single ambition: to grow these iconic franchises and craft experiences that players will remember for generations. As a Sound Designer at Ubisoft Montréal, you will create, adapt, and integrate audio in Unity to support the game’s creative direction and player immersion. Your work will span sound effects, music integration and mixing, and potentially voice integration. The role combines sound reuse, adaptation, and original creation. What you’ll do Explore the game’s design, animation, environments, three-dimensional objects, levels, artificial intelligence, and story to understand its audio needs Develop sound mechanics that support the game’s style and contribute to its sound design and artistic and technical production processes where appropriate Create sound effects , including gunshots and explosions, and adapt existing audio assets to achieve the game’s cartoon-like sound Integrate sounds into Unity , connect them to game events, and coordinate audio integration across programming, level design, animation, and other disciplines Integrate and mix provided music for use in the game, working with tracks that are already composed and pre-mixed Define a realistic audio scope based on tool capabilities and limitations, communicate requirements to programmers, follow up on tools and sound engine features, and discuss priorities with the information technology team supervisor when needed Identify audio production needs , prepare briefs for outsourced sound effects, Foley, ambience, and music when required, review studio deliverables, request corrections, and approve Foley recording sessions with the sound technician and Foley artist Contribute to voice integration and debugging where needed, advise the voice director on delivery in relation to the script, and approve or supervise music recording sessions when required Develop audio test plans with the quality assurance team, test and debug game audio, and help ensure the final quality of the product Plan audio production several months ahead, track progress, manage audio team staffing needs when required, and carry out related tasks What you bring to the team Versatility across voice, music, and sound effects design , rather than a focus on only one area Excellent knowledge of Unity Solid knowledge of audio accessibility , a major asset Sound artistic judgment and the ability to explain complex concepts clearly Excellent knowledge of Pro Tools , Sound Forge , and Musical Instrument Digital Interface (MIDI) Excellent musical knowledge as a musician, composer, or both Basic knowledge of studio audio equipment and sound effects libraries What to send our way Your CV highlighting relevant skills and experiences An audio portfolio or project links showcasing your sound design work ",
+      "ats": "Hitmarker",
+      "direct_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167966654-sound-designer",
+      "job_type": "Full-time",
+      "date_posted": "2026-12-18T20:11:47.022Z",
+      "location": "Montreal, QC, Canada",
+      "salary": "",
+      "salary_currency": "USD",
+      "listing_verification": {
+        "status": "verified",
+        "checked_on": "2026-12-19",
+        "listing_url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167957122-sound-designer",
+        "posting_date_or_recency": "2026-12-18T20:11:47.022Z",
+        "date_source": "employer",
+        "employment_source": "listing"
+      },
+      "sources": [
+        "GameJobs.co",
+        "Hitmarker"
+      ],
+      "duplicate_urls": [
+        "https://gamejobs.co/Sound-Designer-at-Ubisoft-4708",
+        "https://gamejobs.co/Sound-Designer-at-Ubisoft-8670",
+        "https://hitmarker.net/jobs/ubisoft-sound-designer-5877626",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167957122-sound-designer",
+        "https://jobs.smartrecruiters.com/Ubisoft2/744000167966654-sound-designer"
+      ],
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "",
+        "period": "",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board"
       },
       "policy_exception": "Final pay fallback; pay may be undisclosed or not comparable"
     }
