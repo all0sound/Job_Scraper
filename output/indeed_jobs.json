@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19 17:39 UTC",
+  "scraped_at": "2026-12-20 07:25 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
@@ -23,7 +23,7 @@
       "valid_through": "2027-01-29",
       "listing_verification": {
         "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
-        "checked_on": "2026-12-19",
+        "checked_on": "2026-12-20",
         "status": "verified",
         "posting_date_or_recency": "2026-12-09"
       },
@@ -59,7 +59,7 @@
       "valid_through": "2027-06-15T00:00:00",
       "listing_verification": {
         "listing_url": "https://app.eightfold.ai/careers/job/446722785489?domain=qualcomm.com",
-        "checked_on": "2026-12-19",
+        "checked_on": "2026-12-20",
         "status": "verified",
         "posting_date_or_recency": "2026-12-17"
       },
