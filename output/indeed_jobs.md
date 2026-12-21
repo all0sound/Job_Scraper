@@ -1,6 +1,6 @@
 # 🟦 Indeed — Music Technology & Audio Roles
-*Last updated: 2026-12-20 22:52 UTC*
+*Last updated: 2026-12-21 03:28 UTC*
 
-**0 new role(s)** since last run · 2 total in last 24h
+**0 new role(s)** since last run · 0 total in last 24h
 
 No new roles since the last run.
