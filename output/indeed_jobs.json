@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 11:59 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-22 19:58 UTC",
+  "total": 3,
+  "new_count": 2,
   "jobs": [
     {
       "company": "YMCA of Metropolitan Los Angeles",
@@ -38,7 +38,158 @@
         "hourly_min": 18.47,
         "hourly_max": 20.0
       }
+    },
+    {
+      "company": "LONG BEACH COMMUNITY COLLEGE DISTRICT",
+      "title": "PT Faculty POOL - Television and Emerging Media",
+      "location": "Long Beach, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=684fdbdbb57effa3",
+      "direct_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+      "company_url": "https://www.indeed.com/cmp/Long-Beach-Community-College-District",
+      "date_posted": "2026-12-09",
+      "description": "**PT FACULTY POOL - TELEVISION AND EMERGING MEDIA**\n  \n**LONG BEACH CITY COLLEGE**\n\n  \n\n**ABOUT THE POSITON**\n\nThe teaching assignment may be at the Liberal Arts campus, the Trade, Technology and Community Learning campus or other college teaching locations. The assignment may be day, evening, weekend, online or off campus and is subject to change as needed. Part-time faculty positions are as needed positions and do not accrue rights to tenure. Part-time faculty positions offer flexible hours and the opportunity to assist a diverse group of adult students in achieving their educational goals. As one of the most diverse community college districts in southern California, we offer a wide range of opportunities in transfer, general education, vocational and occupational programs.\n\n  \n\n**COLLEGE MISSION**\n\nLong Beach City College is committed to providing equitable student learning and achievement, academic excellence, and workforce development by delivering high quality educational programs and support services to our diverse communities. *We are Purposeful, Focused, Nurturing, Connected and Respectful.*\n\n* **Equal Employment Opportunity Plan**\n* **Strategic Plan**\n* **Office of the Superintendent President**\n  \n\n  \n\nAtLong Beach City College, we celebrate equity, diversity and ensure a positive and inclusive working environment for all college students, faculty, staff, and administrators. We believe diversity fosters awareness, promotes mutual understanding and respect, and provides suitable role models for our students. We are committed to the principles of equal employment opportunity and to hiring qualified applicants who are dedicated to student learning and success.\n\n**Duties**\n----------\n\nThe College seeks candidates who exhibit an understanding and commitment to the community college mission, and who have a passion for commitment to student success. The position encompasses the following professional responsibilities and competencies:\n\n**SERVICE**\n\n* Commitment to serving the needs of the student, department, college, and community.\n* Collaboration across disciplines and utilization of student support resources.\n* May participate in department, division, college committees, and participatory governance activities.\n* May participate in curriculum and program development.\n* Work collegially and collaboratively within the college community.\n* Participation in ongoing professional development.\n\n**TEACHING**\n\n* Ability to create a dynamic learning environment that values instructor/student interaction.\n* Ability to effectively engage with and facilitate authentic learning for students of diverse backgrounds, cultures, and experiences.\n* Ability to adapt teaching pedagogy to the knowledge of each individual and class.\n* Ability to self-reflect and respond to an evidence-based assessment of student learning.\n* Demonstrated experience and commitment to integrating new technologies into the learning process, including but not limited to interactive technologies for on campus and on-line courses.\n* Ability to communicate effectively orally and in writing.\n\n**Qualifications**\n------------------\n\n**MINIMUM QUALIFICATIONS:**\n\n* Any bachelor's degree and two years of professional experience, or any associate degree and six years of professional experience; **OR,**\n\n* Hold a valid credential to teach in the discipline; **OR,**\n\n* The equivalent **AND**,\n\n* Evidence of a sensitivity, understanding, and ability to manage the classroom environment AND effectively provide instruction to community college students of diverse academic, socioeconomic, cultural, disability, and ethnic backgrounds.\n\n**DESIRABLE QUALIFICATIONS:**\n\n* Prior work with High School Students and/or college students\n\n* Ability to teach \"Intro to TV & Media Production\" classes. **AND/OR**\n\n* Muliple camera directing experience with live special events. **AND/OR**\n\n* Ability to teach audio production classes.\n\n**Additional Information**\n--------------------------\n\n**PHYSICAL AND MENTAL DEMANDS**\n  \nThe physical and mental demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this class. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n**Physical Demands**\n\nWhile performing the duties of this job, the employee is regularly required to sit, stand, walk, and speak or hear in classrooms, offices, and campus spaces. Frequently uses hands and fingers for keyboarding, writing, and instructional technology. Occasionally required to reach, stoop, bend, or lift and carry instructional materials or equipment weighing up to 15–20 pounds.\n\n  \n\n**Mental Demands**\n\nWhile performing the duties of this class, the employee is required to sustained concentration, analytical reasoning, and effective written and oral communication. Must manage multiple priorities and deadlines, exercise independent judgment, maintain confidentiality of student and institutional records, and adapt to changing instructional or campus situations.\n\n  \n**WORK ENVIRONMENT**\n  \nWork is performed primarily in a higher education setting across classrooms, offices, and/or online learning platforms, with frequent computer use and periods of sitting and standing. Standard hours vary by instructional schedule, office hours, and department meetings, with occasional evening, weekend, or off-campus/travel commitments for events, fieldwork, or conferences. The role requires independent organization, attention to detail, and meeting recurring academic deadlines throughout the term.  \n  \n  \n  \n  \n\n**REQUIRED APPLICATION MATERIALS**\n\n* A Long Beach Community College District application.\n* A current resume.\n* **ALL graduate and undergraduate transcripts**, showing school name, all college coursework, degree title and conferral date. This includes transcripts for any and all for the following degrees, BA/BS, MA/MS and above (Ed.D, Ph,D, etc.) and ",
+      "salary": "$79.97–$102.16/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "PART TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "valid_through": "2027-01-29",
+      "listing_verification": {
+        "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+        "checked_on": "2026-12-22",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-09"
+      },
+      "distance_miles": 57.5,
+      "employment_category": "part_time",
+      "compensation": {
+        "nominal": "$79.97–$102.16/hr",
+        "period": "hourly",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "hourly_min": 79.97,
+        "hourly_max": 102.16
+      }
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Speech and Audio Systems Engineer",
+      "location": "San Diego, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=cf2658197fe0ad32",
+      "direct_url": "https://app.eightfold.ai/careers/job/446722785489?domain=qualcomm.com",
+      "company_url": "https://www.indeed.com/cmp/Qualcomm",
+      "date_posted": "2026-12-17",
+      "description": "**Company:**\n------------\n\nQualcomm Technologies, Inc.\n\n**Job Area:**\n-------------\n\nEngineering Group, Engineering Group > Multimedia Systems\n\n**General Summary:**\n\nQualcomm's Audio R&D/Systems team is seeking qualified professionals to join its audio division in San Diego, NA. The selected candidate will be responsible for maintaining and developing advanced AI models for speech enhancement, acoustic echo cancellation, neural beamforming, directional voice pickup, identity-based enhancement, distance-based speech isolation, and noise suppression. These technologies will support voice user interaction in humanoid robotics, automotive systems, and other consumer devices.\n\nWe are looking for individuals with demonstrated technical excellence in state-of-the-art AI methodologies for tracking and speech enhancement. Creativity and initiative to apply technical expertise toward innovative technologies within the domains of robotics and automotive audio infotainment are highly valued. The team designs algorithms for a broad spectrum of products, including handsets (smartphones), headsets, IoT devices (such as smart speakers and sound bars), automotive applications, and robotics—encompassing nearly all aspects of audio technology.\n\nThe successful candidate will also contribute to the development of new algorithms that build on deep learning-based approaches for speech enhancement, acoustic echo cancellation, and noise suppression, addressing use cases such as hands-free voice calls, zonal voice\n\ncommunications, voice control, keyword spotting, audio context/scene detection, source separation, and fully supervised speaker diarization.\n\nExpertise in deep learning techniques—including extensive knowledge of CNNs, RNNs, autoencoders, and related audio or voice technologies—is required. Additional strengths in areas such as advanced signal processing, multi-rate signal processing, adaptive beamforming, and distributed microphone array processing for tracking and speech enhancement are considered a plus. We welcome candidates who demonstrate both technical depth and creativity in applying their skills to emerging technologies in robotics and automotive audio environments\n\n**Minimum Qualifications:**\n\n* Bachelor's degree or equivalent in Engineering, Information Systems, Computer Science, or related field.\n\n**Responsibilities:**\n\nThe selected candidate will be responsible for:\n\n* Advancing AI techniques for voice interaction in robotics and automotive.\n* Conducting cutting-edge research in speech enhancement with linear and distributed microphone arrays.\n* Using multi-microphone AI to detect talker count and directionality.\n* Applying multi-rate and adaptive signal processing expertise.\n* Prototyping and demonstrating research concepts.\n* Filing patents and publishing papers on innovative research relevant to our products.\n  \n\n  \n\n**Minimum Qualifications:**\n\n* M.S. in Electrical Engineering or Computer Science\n  \n\n  \n\n**Preferred Qualifications** :\n\n* Strong collaborator\n* Skilled communicator and organizer\n* Experienced with Adobe Audition for audio analysis\n* Works independently and proactively on research ideas\n* Published in IEEE and other scholarly venues\n* Proficient in PyTorch for AI model development, training, and data augmentation\n* Doctorate in Electrical Engineering or Computer Science with relevant voice AI background\n  \n\n  \n\n**Level of Responsibility:**\n\n* Working under some supervision.\n* Providing some supervision/guidance to others.\n\n* Works in the lab, can use hazardous chemicals (e.g., glue, machinery).\n* Making decisions that are moderate in impact; errors may have relatively minor financial impact or effect on projects, operations, or customer relationships; errors may require involvement beyond immediate work group to correct.\n* Using verbal and written communication skills to convey information that may be somewhat complex to others who may have limited knowledge of the subject in question. May require basic negotiation and influence, cooperation, tact, and diplomacy, etc.\n* Working within prescribed budget and resources.\n* Having a moderate amount of influence over key organizational decisions (e.g., is consulted by senior leadership to provide input on key decisions).\n* Completing most tasks with multiple steps which can be performed in various orders; some planning and prioritization must occur to complete the tasks effectively; mistakes may result in some rework.\n* Exercising substantial creativity to innovate new processes, procedures, or work products within guidelines or to achieve established objectives.\n* Using deductive and inductive problem solving; multiple approaches may be taken/necessary to solve the problem; often information is missing or incomplete; intermediate data analysis/interpretation skills may be required.\n* May be solicited during strategic planning period.\n\nQualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries).\n\n**To all Staffing and Recruiting Agencies** : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicite",
+      "salary": "$109k–$164k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "FULL TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "disability-accomodations@qualcomm.com",
+      "ats": "Indeed",
+      "valid_through": "2027-06-15T00:00:00",
+      "listing_verification": {
+        "listing_url": "https://app.eightfold.ai/careers/job/446722785489?domain=qualcomm.com",
+        "checked_on": "2026-12-22",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-17"
+      },
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "$109k–$164k/yr",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "annual_min": 109000,
+        "annual_max": 164000,
+        "california_equivalent_annual_max": 164000,
+        "cost_of_living_method": "BEA RPP 2023: $164,000 x CA 112.6 / CA 112.6",
+        "cost_of_living_source": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area"
+      },
+      "distance_miles": 92.5
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "LONG BEACH COMMUNITY COLLEGE DISTRICT",
+      "title": "PT Faculty POOL - Television and Emerging Media",
+      "location": "Long Beach, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=684fdbdbb57effa3",
+      "direct_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+      "company_url": "https://www.indeed.com/cmp/Long-Beach-Community-College-District",
+      "date_posted": "2026-12-09",
+      "description": "**PT FACULTY POOL - TELEVISION AND EMERGING MEDIA**\n  \n**LONG BEACH CITY COLLEGE**\n\n  \n\n**ABOUT THE POSITON**\n\nThe teaching assignment may be at the Liberal Arts campus, the Trade, Technology and Community Learning campus or other college teaching locations. The assignment may be day, evening, weekend, online or off campus and is subject to change as needed. Part-time faculty positions are as needed positions and do not accrue rights to tenure. Part-time faculty positions offer flexible hours and the opportunity to assist a diverse group of adult students in achieving their educational goals. As one of the most diverse community college districts in southern California, we offer a wide range of opportunities in transfer, general education, vocational and occupational programs.\n\n  \n\n**COLLEGE MISSION**\n\nLong Beach City College is committed to providing equitable student learning and achievement, academic excellence, and workforce development by delivering high quality educational programs and support services to our diverse communities. *We are Purposeful, Focused, Nurturing, Connected and Respectful.*\n\n* **Equal Employment Opportunity Plan**\n* **Strategic Plan**\n* **Office of the Superintendent President**\n  \n\n  \n\nAtLong Beach City College, we celebrate equity, diversity and ensure a positive and inclusive working environment for all college students, faculty, staff, and administrators. We believe diversity fosters awareness, promotes mutual understanding and respect, and provides suitable role models for our students. We are committed to the principles of equal employment opportunity and to hiring qualified applicants who are dedicated to student learning and success.\n\n**Duties**\n----------\n\nThe College seeks candidates who exhibit an understanding and commitment to the community college mission, and who have a passion for commitment to student success. The position encompasses the following professional responsibilities and competencies:\n\n**SERVICE**\n\n* Commitment to serving the needs of the student, department, college, and community.\n* Collaboration across disciplines and utilization of student support resources.\n* May participate in department, division, college committees, and participatory governance activities.\n* May participate in curriculum and program development.\n* Work collegially and collaboratively within the college community.\n* Participation in ongoing professional development.\n\n**TEACHING**\n\n* Ability to create a dynamic learning environment that values instructor/student interaction.\n* Ability to effectively engage with and facilitate authentic learning for students of diverse backgrounds, cultures, and experiences.\n* Ability to adapt teaching pedagogy to the knowledge of each individual and class.\n* Ability to self-reflect and respond to an evidence-based assessment of student learning.\n* Demonstrated experience and commitment to integrating new technologies into the learning process, including but not limited to interactive technologies for on campus and on-line courses.\n* Ability to communicate effectively orally and in writing.\n\n**Qualifications**\n------------------\n\n**MINIMUM QUALIFICATIONS:**\n\n* Any bachelor's degree and two years of professional experience, or any associate degree and six years of professional experience; **OR,**\n\n* Hold a valid credential to teach in the discipline; **OR,**\n\n* The equivalent **AND**,\n\n* Evidence of a sensitivity, understanding, and ability to manage the classroom environment AND effectively provide instruction to community college students of diverse academic, socioeconomic, cultural, disability, and ethnic backgrounds.\n\n**DESIRABLE QUALIFICATIONS:**\n\n* Prior work with High School Students and/or college students\n\n* Ability to teach \"Intro to TV & Media Production\" classes. **AND/OR**\n\n* Muliple camera directing experience with live special events. **AND/OR**\n\n* Ability to teach audio production classes.\n\n**Additional Information**\n--------------------------\n\n**PHYSICAL AND MENTAL DEMANDS**\n  \nThe physical and mental demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this class. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n**Physical Demands**\n\nWhile performing the duties of this job, the employee is regularly required to sit, stand, walk, and speak or hear in classrooms, offices, and campus spaces. Frequently uses hands and fingers for keyboarding, writing, and instructional technology. Occasionally required to reach, stoop, bend, or lift and carry instructional materials or equipment weighing up to 15–20 pounds.\n\n  \n\n**Mental Demands**\n\nWhile performing the duties of this class, the employee is required to sustained concentration, analytical reasoning, and effective written and oral communication. Must manage multiple priorities and deadlines, exercise independent judgment, maintain confidentiality of student and institutional records, and adapt to changing instructional or campus situations.\n\n  \n**WORK ENVIRONMENT**\n  \nWork is performed primarily in a higher education setting across classrooms, offices, and/or online learning platforms, with frequent computer use and periods of sitting and standing. Standard hours vary by instructional schedule, office hours, and department meetings, with occasional evening, weekend, or off-campus/travel commitments for events, fieldwork, or conferences. The role requires independent organization, attention to detail, and meeting recurring academic deadlines throughout the term.  \n  \n  \n  \n  \n\n**REQUIRED APPLICATION MATERIALS**\n\n* A Long Beach Community College District application.\n* A current resume.\n* **ALL graduate and undergraduate transcripts**, showing school name, all college coursework, degree title and conferral date. This includes transcripts for any and all for the following degrees, BA/BS, MA/MS and above (Ed.D, Ph,D, etc.) and ",
+      "salary": "$79.97–$102.16/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "PART TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed",
+      "valid_through": "2027-01-29",
+      "listing_verification": {
+        "listing_url": "https://www.schooljobs.com/careers/lbcc/jobs/216605/pt-faculty-pool-television-and-emerging-media",
+        "checked_on": "2026-12-22",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-09"
+      },
+      "distance_miles": 57.5,
+      "employment_category": "part_time",
+      "compensation": {
+        "nominal": "$79.97–$102.16/hr",
+        "period": "hourly",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "hourly_min": 79.97,
+        "hourly_max": 102.16
+      }
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Speech and Audio Systems Engineer",
+      "location": "San Diego, CA, USA",
+      "url": "https://www.indeed.com/viewjob?jk=cf2658197fe0ad32",
+      "direct_url": "https://app.eightfold.ai/careers/job/446722785489?domain=qualcomm.com",
+      "company_url": "https://www.indeed.com/cmp/Qualcomm",
+      "date_posted": "2026-12-17",
+      "description": "**Company:**\n------------\n\nQualcomm Technologies, Inc.\n\n**Job Area:**\n-------------\n\nEngineering Group, Engineering Group > Multimedia Systems\n\n**General Summary:**\n\nQualcomm's Audio R&D/Systems team is seeking qualified professionals to join its audio division in San Diego, NA. The selected candidate will be responsible for maintaining and developing advanced AI models for speech enhancement, acoustic echo cancellation, neural beamforming, directional voice pickup, identity-based enhancement, distance-based speech isolation, and noise suppression. These technologies will support voice user interaction in humanoid robotics, automotive systems, and other consumer devices.\n\nWe are looking for individuals with demonstrated technical excellence in state-of-the-art AI methodologies for tracking and speech enhancement. Creativity and initiative to apply technical expertise toward innovative technologies within the domains of robotics and automotive audio infotainment are highly valued. The team designs algorithms for a broad spectrum of products, including handsets (smartphones), headsets, IoT devices (such as smart speakers and sound bars), automotive applications, and robotics—encompassing nearly all aspects of audio technology.\n\nThe successful candidate will also contribute to the development of new algorithms that build on deep learning-based approaches for speech enhancement, acoustic echo cancellation, and noise suppression, addressing use cases such as hands-free voice calls, zonal voice\n\ncommunications, voice control, keyword spotting, audio context/scene detection, source separation, and fully supervised speaker diarization.\n\nExpertise in deep learning techniques—including extensive knowledge of CNNs, RNNs, autoencoders, and related audio or voice technologies—is required. Additional strengths in areas such as advanced signal processing, multi-rate signal processing, adaptive beamforming, and distributed microphone array processing for tracking and speech enhancement are considered a plus. We welcome candidates who demonstrate both technical depth and creativity in applying their skills to emerging technologies in robotics and automotive audio environments\n\n**Minimum Qualifications:**\n\n* Bachelor's degree or equivalent in Engineering, Information Systems, Computer Science, or related field.\n\n**Responsibilities:**\n\nThe selected candidate will be responsible for:\n\n* Advancing AI techniques for voice interaction in robotics and automotive.\n* Conducting cutting-edge research in speech enhancement with linear and distributed microphone arrays.\n* Using multi-microphone AI to detect talker count and directionality.\n* Applying multi-rate and adaptive signal processing expertise.\n* Prototyping and demonstrating research concepts.\n* Filing patents and publishing papers on innovative research relevant to our products.\n  \n\n  \n\n**Minimum Qualifications:**\n\n* M.S. in Electrical Engineering or Computer Science\n  \n\n  \n\n**Preferred Qualifications** :\n\n* Strong collaborator\n* Skilled communicator and organizer\n* Experienced with Adobe Audition for audio analysis\n* Works independently and proactively on research ideas\n* Published in IEEE and other scholarly venues\n* Proficient in PyTorch for AI model development, training, and data augmentation\n* Doctorate in Electrical Engineering or Computer Science with relevant voice AI background\n  \n\n  \n\n**Level of Responsibility:**\n\n* Working under some supervision.\n* Providing some supervision/guidance to others.\n\n* Works in the lab, can use hazardous chemicals (e.g., glue, machinery).\n* Making decisions that are moderate in impact; errors may have relatively minor financial impact or effect on projects, operations, or customer relationships; errors may require involvement beyond immediate work group to correct.\n* Using verbal and written communication skills to convey information that may be somewhat complex to others who may have limited knowledge of the subject in question. May require basic negotiation and influence, cooperation, tact, and diplomacy, etc.\n* Working within prescribed budget and resources.\n* Having a moderate amount of influence over key organizational decisions (e.g., is consulted by senior leadership to provide input on key decisions).\n* Completing most tasks with multiple steps which can be performed in various orders; some planning and prioritization must occur to complete the tasks effectively; mistakes may result in some rework.\n* Exercising substantial creativity to innovate new processes, procedures, or work products within guidelines or to achieve established objectives.\n* Using deductive and inductive problem solving; multiple approaches may be taken/necessary to solve the problem; often information is missing or incomplete; intermediate data analysis/interpretation skills may be required.\n* May be solicited during strategic planning period.\n\nQualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries).\n\n**To all Staffing and Recruiting Agencies** : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicite",
+      "salary": "$109k–$164k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "FULL TIME",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "disability-accomodations@qualcomm.com",
+      "ats": "Indeed",
+      "valid_through": "2027-06-15T00:00:00",
+      "listing_verification": {
+        "listing_url": "https://app.eightfold.ai/careers/job/446722785489?domain=qualcomm.com",
+        "checked_on": "2026-12-22",
+        "status": "verified",
+        "posting_date_or_recency": "2026-12-17"
+      },
+      "employment_category": "full_time",
+      "compensation": {
+        "nominal": "$109k–$164k/yr",
+        "period": "annual",
+        "source": "reputable_secondary_board",
+        "source_label": "Reputable secondary board",
+        "currency": "USD",
+        "annual_min": 109000,
+        "annual_max": 164000,
+        "california_equivalent_annual_max": 164000,
+        "cost_of_living_method": "BEA RPP 2023: $164,000 x CA 112.6 / CA 112.6",
+        "cost_of_living_source": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area"
+      },
+      "distance_miles": 92.5
+    }
+  ]
 }
