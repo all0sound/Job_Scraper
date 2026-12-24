@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Music Technology & Audio Roles
-*Last updated: 2026-12-24 10:01 UTC*
+*Last updated: 2026-12-24 21:23 UTC*
 
 **0 new role(s)** since last run · 0 total in last 1h
 
