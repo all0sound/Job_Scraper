@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25 19:20 UTC",
+  "scraped_at": "2026-12-26 18:09 UTC",
   "total": 1,
   "new_count": 0,
   "jobs": [
@@ -17,7 +17,7 @@
       "salary_currency": "USD",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-25",
+        "checked_on": "2026-12-26",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
