@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 18:34 UTC",
+  "scraped_at": "2026-12-28 23:22 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "title": "Audio Engineer - (Part Time - On Call) - Los Angeles",
@@ -16,7 +16,7 @@
       "direct_url": "https://apply.workable.com/sideinc/j/AC65EE6E96#/los-angeles-california-united-states",
       "listing_verification": {
         "status": "verified",
-        "checked_on": "2026-12-27",
+        "checked_on": "2026-12-28",
         "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
         "posting_date_or_recency": "",
         "date_source": "board",
@@ -47,49 +47,5 @@
       }
     }
   ],
-  "new_jobs": [
-    {
-      "title": "Audio Engineer - (Part Time - On Call) - Los Angeles",
-      "company": "Side",
-      "url": "https://apply.workable.com/j/AC65EE6E96#/los-angeles-california-united-states",
-      "ats": "ASGC",
-      "job_type": "Full-Time",
-      "location": "Los Angeles, California, United States",
-      "board_activated_on": "2026-12-09",
-      "date_posted": "2026-12-08T00:00:00+00:00",
-      "description": "Audio Engineer - (Part Time - On Call) - Los Angeles - Side",
-      "direct_url": "https://apply.workable.com/sideinc/j/AC65EE6E96#/los-angeles-california-united-states",
-      "listing_verification": {
-        "status": "verified",
-        "checked_on": "2026-12-27",
-        "listing_url": "https://apply.workable.com/sideinc/j/AC65EE6E96",
-        "posting_date_or_recency": "",
-        "date_source": "board",
-        "employment_source": "board"
-      },
-      "distance_miles": 56.8,
-      "sources": [
-        "ASGC",
-        "GameJobs.co",
-        "Hitmarker"
-      ],
-      "salary": "USD $30 / hour",
-      "salary_currency": "USD",
-      "duplicate_urls": [
-        "https://apply.workable.com/sideinc/j/AC65EE6E96",
-        "https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side",
-        "https://hitmarker.net/jobs/side-audio-engineer-part-time-on-call-los-angeles-5797268"
-      ],
-      "employment_category": "part_time",
-      "compensation": {
-        "nominal": "USD $30 / hour",
-        "period": "hourly",
-        "source": "reputable_secondary_board",
-        "source_label": "Reputable secondary board",
-        "currency": "USD",
-        "hourly_min": 30.0,
-        "hourly_max": 30.0
-      }
-    }
-  ]
+  "new_jobs": []
 }
