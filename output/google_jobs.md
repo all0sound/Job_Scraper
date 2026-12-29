@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — Music Technology & Audio Roles
-*Last updated: 2026-12-28 08:46 UTC*
+*Last updated: 2026-12-29 08:47 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
