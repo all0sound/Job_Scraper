@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T20:17:18.987613+00:00",
+  "updated_at": "2026-12-31T20:35:15.843950+00:00",
   "sources": [
     {
       "source": "ASGC",
       "url": "https://jobs.asgc.gg/",
-      "checked_at": "2026-12-30T20:12:25.872068+00:00",
-      "raw": 184,
+      "checked_at": "2026-12-31T20:30:28.295015+00:00",
+      "raw": 181,
       "verified": 50,
       "errors": 36,
       "status": "partial",
@@ -16,7 +16,7 @@
     {
       "source": "Games Jobs Index",
       "url": "https://gamesjobsindex.com/game-jobs/audio.html",
-      "checked_at": "2026-12-30T20:13:34.176913+00:00",
+      "checked_at": "2026-12-31T20:31:41.012857+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -26,7 +26,7 @@
     {
       "source": "Games Jobs Direct",
       "url": "https://www.gamesjobsdirect.com/results?k=audio",
-      "checked_at": "2026-12-30T20:13:34.176935+00:00",
+      "checked_at": "2026-12-31T20:31:41.012875+00:00",
       "raw": 1,
       "verified": 1,
       "errors": 0,
@@ -37,7 +37,7 @@
     {
       "source": "Hitmarker",
       "url": "https://hitmarker.net/jobs",
-      "checked_at": "2026-12-30T20:13:35.321156+00:00",
+      "checked_at": "2026-12-31T20:31:42.232816+00:00",
       "raw": 35,
       "verified": 28,
       "errors": 7,
@@ -49,7 +49,7 @@
     {
       "source": "Remote Game Jobs",
       "url": "https://remotegamejobs.com/remote-game-music-sound-design-jobs",
-      "checked_at": "2026-12-30T20:13:54.013570+00:00",
+      "checked_at": "2026-12-31T20:32:01.266757+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -60,7 +60,7 @@
     {
       "source": "GameJobs.co",
       "url": "https://gamejobs.co/search?q=audio",
-      "checked_at": "2026-12-30T20:13:54.804564+00:00",
+      "checked_at": "2026-12-31T20:32:02.041158+00:00",
       "raw": 29,
       "verified": 24,
       "errors": 5,
@@ -72,7 +72,7 @@
     {
       "source": "GameDevJobs",
       "url": "https://gamejobs.co/",
-      "checked_at": "2026-12-30T20:14:22.157175+00:00",
+      "checked_at": "2026-12-31T20:32:27.596258+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -82,7 +82,7 @@
     {
       "source": "ArtStation",
       "url": "https://www.artstation.com/jobs",
-      "checked_at": "2026-12-30T20:14:22.157194+00:00",
+      "checked_at": "2026-12-31T20:32:27.596274+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -92,7 +92,7 @@
     {
       "source": "Grackle HQ",
       "url": "https://gracklehq.com/jobs?department=Audio",
-      "checked_at": "2026-12-30T20:14:22.404761+00:00",
+      "checked_at": "2026-12-31T20:32:27.792819+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -102,7 +102,7 @@
     {
       "source": "Skillsearch",
       "url": "https://www.skillsearch.com/search?keywords=audio",
-      "checked_at": "2026-12-30T20:14:47.651267+00:00",
+      "checked_at": "2026-12-31T20:32:53.104931+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -114,7 +114,7 @@
     {
       "source": "Work With Indies",
       "url": "https://www.workwithindies.com/categories/audio",
-      "checked_at": "2026-12-30T20:14:48.340625+00:00",
+      "checked_at": "2026-12-31T20:32:53.855980+00:00",
       "raw": 1,
       "verified": 1,
       "errors": 0,
@@ -125,7 +125,7 @@
     {
       "source": "PlayHire",
       "url": "https://playhire.io/",
-      "checked_at": "2026-12-30T20:14:48.892852+00:00",
+      "checked_at": "2026-12-31T20:32:54.290712+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -135,7 +135,7 @@
     {
       "source": "Indeed",
       "status": "candidates_found",
-      "raw": 9,
+      "raw": 7,
       "detail": "See workflow logs for query/page errors."
     },
     {
