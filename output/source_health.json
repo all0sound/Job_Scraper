@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-31T20:35:15.843950+00:00",
+  "updated_at": "2027-01-01T20:55:02.945150+00:00",
   "sources": [
     {
       "source": "ASGC",
       "url": "https://jobs.asgc.gg/",
-      "checked_at": "2026-12-31T20:30:28.295015+00:00",
-      "raw": 181,
+      "checked_at": "2027-01-01T20:50:03.456389+00:00",
+      "raw": 182,
       "verified": 50,
       "errors": 36,
       "status": "partial",
-      "last_error": "Response does not contain the direct job listing",
+      "last_error": "429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/San-Mateo/Technical-Sound-Designer--Contract----Sledgehammer-Games_R028256",
       "details_limit": 100,
       "truncated": true
     },
     {
       "source": "Games Jobs Index",
       "url": "https://gamesjobsindex.com/game-jobs/audio.html",
-      "checked_at": "2026-12-31T20:31:41.012857+00:00",
+      "checked_at": "2027-01-01T20:51:14.165690+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -26,7 +26,7 @@
     {
       "source": "Games Jobs Direct",
       "url": "https://www.gamesjobsdirect.com/results?k=audio",
-      "checked_at": "2026-12-31T20:31:41.012875+00:00",
+      "checked_at": "2027-01-01T20:51:14.165706+00:00",
       "raw": 1,
       "verified": 1,
       "errors": 0,
@@ -37,7 +37,7 @@
     {
       "source": "Hitmarker",
       "url": "https://hitmarker.net/jobs",
-      "checked_at": "2026-12-31T20:31:42.232816+00:00",
+      "checked_at": "2027-01-01T20:51:15.469891+00:00",
       "raw": 35,
       "verified": 28,
       "errors": 7,
@@ -49,7 +49,7 @@
     {
       "source": "Remote Game Jobs",
       "url": "https://remotegamejobs.com/remote-game-music-sound-design-jobs",
-      "checked_at": "2026-12-31T20:32:01.266757+00:00",
+      "checked_at": "2027-01-01T20:51:34.885402+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -60,9 +60,9 @@
     {
       "source": "GameJobs.co",
       "url": "https://gamejobs.co/search?q=audio",
-      "checked_at": "2026-12-31T20:32:02.041158+00:00",
-      "raw": 29,
-      "verified": 24,
+      "checked_at": "2027-01-01T20:51:35.801366+00:00",
+      "raw": 28,
+      "verified": 23,
       "errors": 5,
       "status": "partial",
       "last_error": "Response does not contain the direct job listing",
@@ -72,7 +72,7 @@
     {
       "source": "GameDevJobs",
       "url": "https://gamejobs.co/",
-      "checked_at": "2026-12-31T20:32:27.596258+00:00",
+      "checked_at": "2027-01-01T20:51:59.468885+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -82,7 +82,7 @@
     {
       "source": "ArtStation",
       "url": "https://www.artstation.com/jobs",
-      "checked_at": "2026-12-31T20:32:27.596274+00:00",
+      "checked_at": "2027-01-01T20:51:59.468899+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -92,7 +92,7 @@
     {
       "source": "Grackle HQ",
       "url": "https://gracklehq.com/jobs?department=Audio",
-      "checked_at": "2026-12-31T20:32:27.792819+00:00",
+      "checked_at": "2027-01-01T20:51:59.758219+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 1,
@@ -102,7 +102,7 @@
     {
       "source": "Skillsearch",
       "url": "https://www.skillsearch.com/search?keywords=audio",
-      "checked_at": "2026-12-31T20:32:53.104931+00:00",
+      "checked_at": "2027-01-01T20:52:25.026722+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -114,7 +114,7 @@
     {
       "source": "Work With Indies",
       "url": "https://www.workwithindies.com/categories/audio",
-      "checked_at": "2026-12-31T20:32:53.855980+00:00",
+      "checked_at": "2027-01-01T20:52:25.714832+00:00",
       "raw": 1,
       "verified": 1,
       "errors": 0,
@@ -125,7 +125,7 @@
     {
       "source": "PlayHire",
       "url": "https://playhire.io/",
-      "checked_at": "2026-12-31T20:32:54.290712+00:00",
+      "checked_at": "2027-01-01T20:52:26.242510+00:00",
       "raw": 0,
       "verified": 0,
       "errors": 0,
@@ -135,7 +135,7 @@
     {
       "source": "Indeed",
       "status": "candidates_found",
-      "raw": 7,
+      "raw": 6,
       "detail": "See workflow logs for query/page errors."
     },
     {
